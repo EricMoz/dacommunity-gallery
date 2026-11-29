@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:37:43.206056+00:00",
+  "generated_at": "2026-11-29T16:45:31.781942+00:00",
   "source": "mints_created_by_wallet_on_ethereum_after_cutoff",
   "cutoff_date": "2026-05-20",
   "collection": {
@@ -2839,7 +2839,7 @@
           }
         ]
       },
-      "minted_at": null,
+      "minted_at": "2026-07-12T04:08:23+00:00",
       "is_1_of_1": true,
       "edition_size": 1,
       "award_category": "trillion_club",
