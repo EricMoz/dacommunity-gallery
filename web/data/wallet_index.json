@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:45:42.230128+00:00",
+  "generated_at": "2026-11-30T20:49:44.504741+00:00",
   "holders_index": {
     "ens_aliases": {
       "lostthegame.eth": "0xdc6b8282de4b9d7840b4b9dbb35fcc5c3a97e684",
@@ -40,20 +40,7 @@
       "jupiterphii.eth": "0x63795d3b68d42d8a169975e1536e1416aac71856",
       "jupiterphii.base.eth": "0x63795d3b68d42d8a169975e1536e1416aac71856",
       "billyboop.base.eth": "0xb70701bb877dbf0e07a1576eb49b3311d5c96c6b",
-      "chavy.base.eth": "0x4ceb61f94d4e6d50d4c61de843b2945dc6a539ad",
-      "hodlstar.base.eth": "0x011dddd5b5470d2818bffb400b4e38949fe21ac3",
-      "inshirowetrust.base.eth": "0x3e43287a26acf9e5206f4551ccda29c7d9bea93e",
-      "visualarchive.base.eth": "0x445a6fc0bf61535e7d2ef96258124fdb9a855fdc",
-      "dacatdreams.base.eth": "0x4a5eda0b4a56ae8c3c43c8c194abce4f936e08d5",
-      "wmdsj19880725.base.eth": "0x5469f22fc52ad7a5e1f430a75b1cbd542393dfb0",
-      "jhonnyfolies.base.eth": "0x5b8b03f255a2acf815e59dc55847096c43335385",
-      "henia.base.eth": "0x67f3c18339ac0da29be9573d559a1291100b7c7b",
-      "pieface.base.eth": "0x68cd16cacbaaca45dfd0f0e7e2609d273a0d4083",
-      "pa3gba.base.eth": "0x7f23f1c4be15fa3adabc821de9ef70efa5503f24",
-      "gottothird.base.eth": "0x7f284d2167b3bb8d8f6669593f4c24e752b54812",
-      "slowfreeze.base.eth": "0x93b34003169bd7cdb3e0710fedff4cb6795a32ef",
-      "mozcat.base.eth": "0xcba66b48a1c9e3b104b1fb0caa57c026926deafe",
-      "lostthegame.base.eth": "0xdc6b8282de4b9d7840b4b9dbb35fcc5c3a97e684"
+      "chavy.base.eth": "0x4ceb61f94d4e6d50d4c61de843b2945dc6a539ad"
     },
     "by_address": {
       "0xdc6b8282de4b9d7840b4b9dbb35fcc5c3a97e684": {
@@ -719,7 +706,7 @@
         "base_name": "dacatdreams.base.eth",
         "collection_quantity": 92,
         "unique_pieces": 48,
-        "last_ens_resolved": 1795801607.1120996,
+        "last_ens_resolved": 1796071384.5076363,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -973,8 +960,8 @@
         "base_name": null,
         "collection_quantity": 55,
         "unique_pieces": 44,
-        "last_ens_resolved": 1795801608.781528,
-        "last_profile_resolved": 1795977213.181821,
+        "last_ens_resolved": 1796071385.9851887,
+        "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
           {
@@ -1207,8 +1194,8 @@
         "base_name": null,
         "collection_quantity": 48,
         "unique_pieces": 34,
-        "last_ens_resolved": 1795801610.0722194,
-        "last_profile_resolved": 1795977213.181821,
+        "last_ens_resolved": 1796071387.6804593,
+        "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
           {
@@ -1391,7 +1378,7 @@
         "base_name": null,
         "collection_quantity": 35,
         "unique_pieces": 35,
-        "last_ens_resolved": 1795801611.113792,
+        "last_ens_resolved": 1796071389.2643263,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -1580,8 +1567,8 @@
         "base_name": null,
         "collection_quantity": 22,
         "unique_pieces": 22,
-        "last_ens_resolved": 1795801612.334859,
-        "last_profile_resolved": 1795977213.181821,
+        "last_ens_resolved": 1796071391.3496373,
+        "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
           {
@@ -1704,7 +1691,7 @@
         "base_name": "henia.base.eth",
         "collection_quantity": 19,
         "unique_pieces": 11,
-        "last_ens_resolved": 1795801614.2996593,
+        "last_ens_resolved": 1796071392.5312457,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -1773,8 +1760,8 @@
         "base_name": null,
         "collection_quantity": 17,
         "unique_pieces": 17,
-        "last_ens_resolved": 1795801615.5714207,
-        "last_profile_resolved": 1795977213.181821,
+        "last_ens_resolved": 1796071399.722241,
+        "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
           {
@@ -1872,7 +1859,7 @@
         "base_name": null,
         "collection_quantity": 9,
         "unique_pieces": 8,
-        "last_ens_resolved": 1795801616.0506089,
+        "last_ens_resolved": 1796071400.5746095,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -1926,7 +1913,7 @@
         "base_name": "hodlstar.base.eth",
         "collection_quantity": 9,
         "unique_pieces": 5,
-        "last_ens_resolved": 1795801617.0166883,
+        "last_ens_resolved": 1796071401.8494058,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -1965,7 +1952,7 @@
         "base_name": null,
         "collection_quantity": 8,
         "unique_pieces": 8,
-        "last_ens_resolved": 1795801617.4014957,
+        "last_ens_resolved": 1796071402.2036576,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2019,8 +2006,8 @@
         "base_name": null,
         "collection_quantity": 3,
         "unique_pieces": 2,
-        "last_ens_resolved": 1795801618.7835896,
-        "last_profile_resolved": 1795977213.181821,
+        "last_ens_resolved": 1796071403.7256007,
+        "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
           {
@@ -2043,8 +2030,8 @@
         "base_name": null,
         "collection_quantity": 3,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801620.24274,
-        "last_profile_resolved": 1795977213.181821,
+        "last_ens_resolved": 1796071405.1096392,
+        "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
           {
@@ -2062,7 +2049,7 @@
         "base_name": null,
         "collection_quantity": 3,
         "unique_pieces": 3,
-        "last_ens_resolved": 1795801621.186313,
+        "last_ens_resolved": 1796071405.750836,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2091,8 +2078,8 @@
         "base_name": null,
         "collection_quantity": 2,
         "unique_pieces": 2,
-        "last_ens_resolved": 1795801622.45543,
-        "last_profile_resolved": 1795977213.181821,
+        "last_ens_resolved": 1796071407.2003386,
+        "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
           {
@@ -2115,8 +2102,8 @@
         "base_name": null,
         "collection_quantity": 2,
         "unique_pieces": 2,
-        "last_ens_resolved": 1795801623.6571193,
-        "last_profile_resolved": 1795977213.181821,
+        "last_ens_resolved": 1796071408.4461706,
+        "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
           {
@@ -2163,7 +2150,7 @@
         "base_name": "wmdsj19880725.base.eth",
         "collection_quantity": 2,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801625.1536531,
+        "last_ens_resolved": 1796071409.4605267,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2182,8 +2169,8 @@
         "base_name": null,
         "collection_quantity": 2,
         "unique_pieces": 2,
-        "last_ens_resolved": 1795801626.369547,
-        "last_profile_resolved": 1795977213.181821,
+        "last_ens_resolved": 1796071410.8621588,
+        "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
           {
@@ -2206,8 +2193,8 @@
         "base_name": null,
         "collection_quantity": 2,
         "unique_pieces": 2,
-        "last_ens_resolved": 1795801627.575115,
-        "last_profile_resolved": 1795977213.181821,
+        "last_ens_resolved": 1796071412.3344421,
+        "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
           {
@@ -2230,7 +2217,7 @@
         "base_name": null,
         "collection_quantity": 2,
         "unique_pieces": 2,
-        "last_ens_resolved": 1795801629.8445919,
+        "last_ens_resolved": 1796071413.683383,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2254,7 +2241,7 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801631.5944262,
+        "last_ens_resolved": 1796071414.7159908,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2273,7 +2260,7 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801631.936567,
+        "last_ens_resolved": 1796071415.0765479,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2292,7 +2279,7 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801638.7108598,
+        "last_ens_resolved": 1796071416.1989355,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2311,8 +2298,8 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801639.9913006,
-        "last_profile_resolved": 1795977213.181821,
+        "last_ens_resolved": 1796071417.62627,
+        "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
           {
@@ -2330,7 +2317,7 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801647.0441263,
+        "last_ens_resolved": 1796071418.9522305,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2349,8 +2336,8 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801648.1700125,
-        "last_profile_resolved": 1795977213.181821,
+        "last_ens_resolved": 1796071420.4836779,
+        "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
           {
@@ -2368,8 +2355,8 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801649.8343773,
-        "last_profile_resolved": 1795977213.181821,
+        "last_ens_resolved": 1796071421.872504,
+        "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
           {
@@ -2387,8 +2374,8 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801651.1382923,
-        "last_profile_resolved": 1795977213.181821,
+        "last_ens_resolved": 1796071423.3726935,
+        "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
           {
@@ -2406,7 +2393,7 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801652.170779,
+        "last_ens_resolved": 1796071424.587541,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2425,7 +2412,7 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801653.2424881,
+        "last_ens_resolved": 1796071425.7324197,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2444,8 +2431,8 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801654.5326097,
-        "last_profile_resolved": 1795977213.181821,
+        "last_ens_resolved": 1796071427.3405428,
+        "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
           {
@@ -2463,7 +2450,7 @@
         "base_name": "slowfreeze.base.eth",
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801655.014696,
+        "last_ens_resolved": 1796071427.8114817,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2482,7 +2469,7 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801656.4644525,
+        "last_ens_resolved": 1796071429.1449137,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2501,8 +2488,8 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801657.7256694,
-        "last_profile_resolved": 1795977213.181821,
+        "last_ens_resolved": 1796071430.5437093,
+        "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
           {
@@ -2520,7 +2507,7 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801659.2580707,
+        "last_ens_resolved": 1796071431.5669968,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2539,7 +2526,7 @@
         "base_name": "gottothird.base.eth",
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801660.5859303,
+        "last_ens_resolved": 1796071432.707721,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2558,7 +2545,7 @@
         "base_name": "pa3gba.base.eth",
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801660.9476664,
+        "last_ens_resolved": 1796071433.05899,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2577,8 +2564,8 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801662.151385,
-        "last_profile_resolved": 1795977213.181821,
+        "last_ens_resolved": 1796071434.3475988,
+        "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
           {
@@ -2596,7 +2583,7 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801663.1349125,
+        "last_ens_resolved": 1796071435.3467882,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2615,8 +2602,8 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801664.2181122,
-        "last_profile_resolved": 1795977213.181821,
+        "last_ens_resolved": 1796071442.6590092,
+        "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
           {
@@ -2634,7 +2621,7 @@
         "base_name": "pieface.base.eth",
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801665.1976929,
+        "last_ens_resolved": 1796071443.8090017,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2653,7 +2640,7 @@
         "base_name": "shortcut.base.eth",
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801665.5585344,
+        "last_ens_resolved": 1796071444.239689,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2672,8 +2659,8 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801666.759021,
-        "last_profile_resolved": 1795977213.181821,
+        "last_ens_resolved": 1796071445.9445534,
+        "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
           {
@@ -2691,7 +2678,7 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801667.7215874,
+        "last_ens_resolved": 1796071447.0682955,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2710,7 +2697,7 @@
         "base_name": "jhonnyfolies.base.eth",
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801668.789719,
+        "last_ens_resolved": 1796071449.530923,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2729,7 +2716,7 @@
         "base_name": "aerospace.base.eth",
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801670.1205196,
+        "last_ens_resolved": 1796071450.8273606,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2748,8 +2735,8 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801671.4030344,
-        "last_profile_resolved": 1795977213.181821,
+        "last_ens_resolved": 1796071452.1094935,
+        "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
           {
@@ -2767,7 +2754,7 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801672.4531095,
+        "last_ens_resolved": 1796071453.1899822,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2786,7 +2773,7 @@
         "base_name": "visualarchive.base.eth",
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801673.4957986,
+        "last_ens_resolved": 1796071454.2002707,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2805,7 +2792,7 @@
         "base_name": "inshirowetrust.base.eth",
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801674.7105813,
+        "last_ens_resolved": 1796071455.9631436,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2824,7 +2811,7 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801675.8377254,
+        "last_ens_resolved": 1796071457.3533232,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2843,7 +2830,7 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801676.9211628,
+        "last_ens_resolved": 1796071461.5259655,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2881,7 +2868,7 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801678.882689,
+        "last_ens_resolved": 1796071463.2142048,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2900,8 +2887,8 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801681.1931283,
-        "last_profile_resolved": 1795977213.181821,
+        "last_ens_resolved": 1796071464.5775523,
+        "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
           {
@@ -2919,7 +2906,7 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801682.4078734,
+        "last_ens_resolved": 1796071465.5938318,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2938,7 +2925,7 @@
         "base_name": null,
         "collection_quantity": 1,
         "unique_pieces": 1,
-        "last_ens_resolved": 1795801689.238604,
+        "last_ens_resolved": 1796071466.7806468,
         "last_profile_resolved": null,
         "profile_checked": true,
         "holdings": [
@@ -2957,7 +2944,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801970.3813498,
+        "last_ens_resolved": 1796071758.907831,
         "last_profile_resolved": 1795977213.181821,
         "profile_checked": true,
         "holdings": []
@@ -2970,7 +2957,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801970.5552042,
+        "last_ens_resolved": 1796071759.1945093,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -2983,7 +2970,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801970.9215994,
+        "last_ens_resolved": 1796071759.6766505,
         "last_profile_resolved": 1795977213.181821,
         "profile_checked": true,
         "holdings": []
@@ -2996,7 +2983,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801971.1164253,
+        "last_ens_resolved": 1796071760.1377723,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -3009,7 +2996,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801971.7553835,
+        "last_ens_resolved": 1796071764.660091,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -3022,7 +3009,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801972.1389532,
+        "last_ens_resolved": 1796071764.872436,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -3035,7 +3022,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801972.4709253,
+        "last_ens_resolved": 1796071765.348088,
         "last_profile_resolved": 1795977213.181821,
         "profile_checked": true,
         "holdings": []
@@ -3048,7 +3035,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801973.4097736,
+        "last_ens_resolved": 1796071766.2703815,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -3061,7 +3048,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801974.0797215,
+        "last_ens_resolved": 1796071767.08871,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -3074,7 +3061,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801974.2837243,
+        "last_ens_resolved": 1796071767.396194,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -3087,7 +3074,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801974.5228589,
+        "last_ens_resolved": 1796071767.561787,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -3100,7 +3087,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801974.9342082,
+        "last_ens_resolved": 1796071768.0116704,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -3113,7 +3100,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801977.1218042,
+        "last_ens_resolved": 1796071768.783771,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -3126,7 +3113,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801977.4401474,
+        "last_ens_resolved": 1796071769.2173564,
         "last_profile_resolved": 1795977213.181821,
         "profile_checked": true,
         "holdings": []
@@ -3139,7 +3126,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801977.792237,
+        "last_ens_resolved": 1796071769.6616094,
         "last_profile_resolved": 1795977213.181821,
         "profile_checked": true,
         "holdings": []
@@ -3152,7 +3139,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801978.1414537,
+        "last_ens_resolved": 1796071770.0777688,
         "last_profile_resolved": 1795977213.181821,
         "profile_checked": true,
         "holdings": []
@@ -3165,20 +3152,22 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801978.732345,
+        "last_ens_resolved": 1796071770.757315,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
       },
       "0xa3b61e2076ca08a8021e2f48906be8123bd536b2": {
         "address": "0xa3b61e2076ca08a8021e2f48906be8123bd536b2",
-        "ens_name": "warriorpr.eth",
-        "ens_history": [],
+        "ens_name": "[a22f259fa558cc50e6295074723698752432b0c1c8befde1d274ff1d6b60bdfa].eth",
+        "ens_history": [
+          "warriorpr.eth"
+        ],
         "username": null,
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801979.4793816,
+        "last_ens_resolved": 1796071771.3667502,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -3191,7 +3180,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801979.7576735,
+        "last_ens_resolved": 1796071771.6023593,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -3204,7 +3193,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801981.9733884,
+        "last_ens_resolved": 1796071772.6885347,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -3217,7 +3206,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801982.3219688,
+        "last_ens_resolved": 1796071773.0762327,
         "last_profile_resolved": 1795977213.181821,
         "profile_checked": true,
         "holdings": []
@@ -3230,7 +3219,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801986.0935974,
+        "last_ens_resolved": 1796071773.7435875,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -3243,7 +3232,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801986.23581,
+        "last_ens_resolved": 1796071774.2011883,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -3256,7 +3245,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801986.4071696,
+        "last_ens_resolved": 1796071774.563019,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -3269,7 +3258,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801990.9838512,
+        "last_ens_resolved": 1796071774.877672,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -3282,7 +3271,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801991.1654563,
+        "last_ens_resolved": 1796071775.0373912,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -3295,7 +3284,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801991.8229132,
+        "last_ens_resolved": 1796071781.705404,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -3308,7 +3297,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801995.218237,
+        "last_ens_resolved": 1796071782.0138104,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -3321,7 +3310,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801995.963283,
+        "last_ens_resolved": 1796071782.8006644,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -3334,7 +3323,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801996.2831032,
+        "last_ens_resolved": 1796071783.1892502,
         "last_profile_resolved": 1795977213.181821,
         "profile_checked": true,
         "holdings": []
@@ -3347,7 +3336,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801996.954897,
+        "last_ens_resolved": 1796071783.914656,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -3360,7 +3349,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801997.5582604,
+        "last_ens_resolved": 1796071784.5046358,
         "last_profile_resolved": 1794761477.863914,
         "profile_checked": true,
         "holdings": []
@@ -3555,7 +3544,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801980.0767035,
+        "last_ens_resolved": 1796071772.0072036,
         "last_profile_resolved": 1795977213.181821,
         "profile_checked": true,
         "holdings": []
@@ -3568,7 +3557,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795801997.297966,
+        "last_ens_resolved": 1796071784.3103268,
         "last_profile_resolved": 1795977213.181821,
         "profile_checked": true,
         "holdings": []
@@ -3619,24 +3608,21 @@
         "ens_name": "saphoroth.eth",
         "username": "Saphoroth",
         "unique_pieces": 65,
-        "collection_quantity": 393,
-        "base_name": "lostthegame.base.eth"
+        "collection_quantity": 393
       },
       {
         "address": "0xcba66b48a1c9e3b104b1fb0caa57c026926deafe",
         "ens_name": "mozvane.eth",
         "username": "mozvane.eth",
         "unique_pieces": 60,
-        "collection_quantity": 280,
-        "base_name": "mozcat.base.eth"
+        "collection_quantity": 280
       },
       {
         "address": "0x4a5eda0b4a56ae8c3c43c8c194abce4f936e08d5",
         "ens_name": null,
         "username": "daCAT_Dreams",
         "unique_pieces": 48,
-        "collection_quantity": 92,
-        "base_name": "dacatdreams.base.eth"
+        "collection_quantity": 92
       },
       {
         "address": "0xff003d893a2600dd8a773beaeed4097e2d5c3487",
@@ -3678,8 +3664,7 @@
         "ens_name": "doublelion.eth",
         "username": "LenaMAU",
         "unique_pieces": 11,
-        "collection_quantity": 19,
-        "base_name": "henia.base.eth"
+        "collection_quantity": 19
       },
       {
         "address": "0x06eca6ce5f135ed9917b00630c26167de7e6a673",
@@ -3700,8 +3685,7 @@
         "ens_name": null,
         "username": "HodLStaR",
         "unique_pieces": 5,
-        "collection_quantity": 9,
-        "base_name": "hodlstar.base.eth"
+        "collection_quantity": 9
       },
       {
         "address": "0x6372d911ad7329509d683828be1bf5d4eb45bb42",
@@ -3771,8 +3755,7 @@
         "ens_name": "dao100.eth",
         "username": "flysuperman",
         "unique_pieces": 1,
-        "collection_quantity": 2,
-        "base_name": "wmdsj19880725.base.eth"
+        "collection_quantity": 2
       },
       {
         "address": "0xffcd46f8267ea602a9a05b17027a53cae1364298",
@@ -3856,8 +3839,7 @@
         "ens_name": "slowfreeze.eth",
         "username": "Slowfreeze",
         "unique_pieces": 1,
-        "collection_quantity": 1,
-        "base_name": "slowfreeze.base.eth"
+        "collection_quantity": 1
       },
       {
         "address": "0x8f15253e0775e1df0561a875ddf00dae70cf72a7",
@@ -3885,16 +3867,14 @@
         "ens_name": null,
         "username": "yola_yo",
         "unique_pieces": 1,
-        "collection_quantity": 1,
-        "base_name": "gottothird.base.eth"
+        "collection_quantity": 1
       },
       {
         "address": "0x7f23f1c4be15fa3adabc821de9ef70efa5503f24",
         "ens_name": "tibob.eth",
         "username": "pa3gBa",
         "unique_pieces": 1,
-        "collection_quantity": 1,
-        "base_name": "pa3gba.base.eth"
+        "collection_quantity": 1
       },
       {
         "address": "0x77142c2ccc81d0b3dc8569b7d9f460e8b9696232",
@@ -3922,16 +3902,14 @@
         "ens_name": null,
         "username": "Fred12582",
         "unique_pieces": 1,
-        "collection_quantity": 1,
-        "base_name": "pieface.base.eth"
+        "collection_quantity": 1
       },
       {
         "address": "0x68bca5a8bdebe05fb8a6648c7316b4eb7e19a064",
         "ens_name": "ahotwallet.eth",
         "username": "A_Hot_Wallet",
         "unique_pieces": 1,
-        "collection_quantity": 1,
-        "base_name": "shortcut.base.eth"
+        "collection_quantity": 1
       },
       {
         "address": "0x6395aeb764163d8179e946feafb8338752437623",
@@ -3952,16 +3930,14 @@
         "ens_name": null,
         "username": "Jhonny88",
         "unique_pieces": 1,
-        "collection_quantity": 1,
-        "base_name": "jhonnyfolies.base.eth"
+        "collection_quantity": 1
       },
       {
         "address": "0x58e5c387c541ba7c4b04f126adb778fb02715afa",
         "ens_name": null,
         "username": null,
         "unique_pieces": 1,
-        "collection_quantity": 1,
-        "base_name": "aerospace.base.eth"
+        "collection_quantity": 1
       },
       {
         "address": "0x55d5c0aa6486ccd91775f4f2e3258f5d7ceac5ce",
@@ -3982,16 +3958,14 @@
         "ens_name": null,
         "username": "0x445a",
         "unique_pieces": 1,
-        "collection_quantity": 1,
-        "base_name": "visualarchive.base.eth"
+        "collection_quantity": 1
       },
       {
         "address": "0x3e43287a26acf9e5206f4551ccda29c7d9bea93e",
         "ens_name": null,
         "username": null,
         "unique_pieces": 1,
-        "collection_quantity": 1,
-        "base_name": "inshirowetrust.base.eth"
+        "collection_quantity": 1
       },
       {
         "address": "0x356d8dac5f0da039dcc3e22c8b42fde00e79f7e6",
@@ -4163,7 +4137,7 @@
       },
       {
         "address": "0xa3b61e2076ca08a8021e2f48906be8123bd536b2",
-        "ens_name": "warriorpr.eth",
+        "ens_name": "[a22f259fa558cc50e6295074723698752432b0c1c8befde1d274ff1d6b60bdfa].eth",
         "username": null,
         "unique_pieces": 0,
         "collection_quantity": 0
@@ -4313,8 +4287,7 @@
         "ens_name": "jupiterphii.eth",
         "username": "JupiterPhii",
         "unique_pieces": 0,
-        "collection_quantity": 0,
-        "base_name": "jupiterphii.base.eth"
+        "collection_quantity": 0
       },
       {
         "address": "0x76a6a2bc4804f32562648f728afe1490e5a1d80c",
@@ -4349,8 +4322,7 @@
         "ens_name": null,
         "username": "TyBareCat",
         "unique_pieces": 0,
-        "collection_quantity": 0,
-        "base_name": "billyboop.base.eth"
+        "collection_quantity": 0
       },
       {
         "address": "0xb9c31d099da862879e45d7ba6ec3c2ecc8563cec",
@@ -4392,8 +4364,7 @@
         "ens_name": null,
         "username": null,
         "unique_pieces": 0,
-        "collection_quantity": 0,
-        "base_name": "chavy.base.eth"
+        "collection_quantity": 0
       },
       {
         "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
@@ -4403,6 +4374,5 @@
         "collection_quantity": 0
       }
     ]
-  },
-  "profiles_enriched_at": "2026-11-29T18:33:50.193269+00:00"
+  }
 }

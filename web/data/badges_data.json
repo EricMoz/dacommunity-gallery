@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:45:31.781942+00:00",
+  "generated_at": "2026-11-30T20:49:18.496097+00:00",
   "source": "mints_created_by_wallet_on_ethereum_after_cutoff",
   "cutoff_date": "2026-05-20",
   "collection": {
@@ -253,7 +253,7 @@
           {
             "address": "0xa3b61e2076ca08a8021e2f48906be8123bd536b2",
             "quantity": 1,
-            "ens_name": "warriorpr.eth"
+            "ens_name": "[a22f259fa558cc50e6295074723698752432b0c1c8befde1d274ff1d6b60bdfa].eth"
           },
           {
             "address": "0x94ff0ec6ce56b65541f6a4763d35caf51db29821",
@@ -667,14 +667,14 @@
           {
             "address": "0xa3b61e2076ca08a8021e2f48906be8123bd536b2",
             "quantity": 1,
-            "ens_name": "warriorpr.eth"
+            "ens_name": "[a22f259fa558cc50e6295074723698752432b0c1c8befde1d274ff1d6b60bdfa].eth"
           }
         ],
         "holders": [
           {
             "address": "0xa3b61e2076ca08a8021e2f48906be8123bd536b2",
             "quantity": 1,
-            "ens_name": "warriorpr.eth"
+            "ens_name": "[a22f259fa558cc50e6295074723698752432b0c1c8befde1d274ff1d6b60bdfa].eth"
           }
         ]
       },
@@ -1544,7 +1544,7 @@
           {
             "address": "0xa3b61e2076ca08a8021e2f48906be8123bd536b2",
             "quantity": 1,
-            "ens_name": "warriorpr.eth"
+            "ens_name": "[a22f259fa558cc50e6295074723698752432b0c1c8befde1d274ff1d6b60bdfa].eth"
           },
           {
             "address": "0x26ca5d717ea6edf8cb202274a75e08fb8dc0ac8e",
@@ -1570,7 +1570,7 @@
           {
             "address": "0xa3b61e2076ca08a8021e2f48906be8123bd536b2",
             "quantity": 1,
-            "ens_name": "warriorpr.eth"
+            "ens_name": "[a22f259fa558cc50e6295074723698752432b0c1c8befde1d274ff1d6b60bdfa].eth"
           },
           {
             "address": "0x26ca5d717ea6edf8cb202274a75e08fb8dc0ac8e",
@@ -1668,14 +1668,14 @@
           {
             "address": "0xa3b61e2076ca08a8021e2f48906be8123bd536b2",
             "quantity": 1,
-            "ens_name": "warriorpr.eth"
+            "ens_name": "[a22f259fa558cc50e6295074723698752432b0c1c8befde1d274ff1d6b60bdfa].eth"
           }
         ],
         "holders": [
           {
             "address": "0xa3b61e2076ca08a8021e2f48906be8123bd536b2",
             "quantity": 1,
-            "ens_name": "warriorpr.eth"
+            "ens_name": "[a22f259fa558cc50e6295074723698752432b0c1c8befde1d274ff1d6b60bdfa].eth"
           }
         ]
       },
