@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:44:26.786971+00:00",
+  "generated_at": "2026-12-02T05:18:10.916943+00:00",
   "source": "gallery_catalog",
   "collection": {
     "slug": "dacommunity-archive",
@@ -16,7 +16,7 @@
       "ens_name": "dacatdreams.base.eth"
     },
     "contract_name": "daCommunity Archive",
-    "floor_eth": 0.0005,
+    "floor_eth": 0.001,
     "floor_symbol": "ETH",
     "num_owners": 59,
     "total_sales": 2,

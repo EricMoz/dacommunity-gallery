@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:49:44.504741+00:00",
+  "generated_at": "2026-12-02T05:23:12.365189+00:00",
   "holders_index": {
     "ens_aliases": {
       "lostthegame.eth": "0xdc6b8282de4b9d7840b4b9dbb35fcc5c3a97e684",
@@ -28,6 +28,7 @@
       "south-florida.eth": "0x72e48f0ac64a61d62ba7b7aa8fdf1a767009b0da",
       "cryptlos.eth": "0x7614bc6c7439f2c9dab8993ad19abdee69bf6f91",
       "warriorpr.eth": "0xa3b61e2076ca08a8021e2f48906be8123bd536b2",
+      "[a22f259fa558cc50e6295074723698752432b0c1c8befde1d274ff1d6b60bdfa].eth": "0xa3b61e2076ca08a8021e2f48906be8123bd536b2",
       "datrailcat.eth": "0xaeee99d7f45dcf84e54f51c54b04e23a6d1c4b92",
       "dabaker.eth": "0xb7150ba28ddf3680975fae75ac493559d05f784a",
       "daforeman.eth": "0xc553593cd4bfd114ffe80cf8a628cc12b841b327",
@@ -3596,7 +3597,7 @@
         "base_name": null,
         "collection_quantity": 0,
         "unique_pieces": 0,
-        "last_ens_resolved": 1795883865.480596,
+        "last_ens_resolved": 1796188986.054448,
         "last_profile_resolved": 1795369222.6884065,
         "profile_checked": true,
         "holdings": []
