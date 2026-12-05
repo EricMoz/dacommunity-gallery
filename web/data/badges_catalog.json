@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:41:54.304869+00:00",
+  "generated_at": "2026-12-05T16:50:12.310466+00:00",
   "source": "badges_catalog",
   "collection": {
     "slug": "badges",
@@ -3328,7 +3328,7 @@
           }
         ]
       },
-      "minted_at": "2026-05-28T04:36:23+00:00",
+      "minted_at": null,
       "is_1_of_1": true,
       "award_category": "trillion_club",
       "unclaimed_or_available": false,
@@ -3403,10 +3403,22 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 0,
-        "circulating_copies": 0,
-        "top_holders": [],
-        "holders": []
+        "holder_count": 1,
+        "circulating_copies": 1,
+        "top_holders": [
+          {
+            "address": "0x6376c6dbb1ce863f39ba3fa9530b3308104887aa",
+            "quantity": 1,
+            "ens_name": "grumpyx.eth"
+          }
+        ],
+        "holders": [
+          {
+            "address": "0x6376c6dbb1ce863f39ba3fa9530b3308104887aa",
+            "quantity": 1,
+            "ens_name": "grumpyx.eth"
+          }
+        ]
       },
       "minted_at": "2026-10-08T05:39:35+00:00",
       "is_1_of_1": false,
