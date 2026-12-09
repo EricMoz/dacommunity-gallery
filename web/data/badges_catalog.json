@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T20:02:59.014740+00:00",
+  "generated_at": "2026-12-09T23:05:03.908498+00:00",
   "source": "badges_catalog",
   "collection": {
     "slug": "badges",
@@ -1986,40 +1986,10 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 3,
-        "circulating_copies": 3,
-        "top_holders": [
-          {
-            "address": "0xdf7c2ea52e52d6662e2c9e05c43b2b74b60a6868",
-            "quantity": 1,
-            "ens_name": "dabeezy.eth"
-          },
-          {
-            "address": "0xde2b0abc3e2aa8100a2557f5142993c3aa18a2f1",
-            "quantity": 1
-          },
-          {
-            "address": "0xcba66b48a1c9e3b104b1fb0caa57c026926deafe",
-            "quantity": 1,
-            "ens_name": "mozvane.eth"
-          }
-        ],
-        "holders": [
-          {
-            "address": "0xdf7c2ea52e52d6662e2c9e05c43b2b74b60a6868",
-            "quantity": 1,
-            "ens_name": "dabeezy.eth"
-          },
-          {
-            "address": "0xde2b0abc3e2aa8100a2557f5142993c3aa18a2f1",
-            "quantity": 1
-          },
-          {
-            "address": "0xcba66b48a1c9e3b104b1fb0caa57c026926deafe",
-            "quantity": 1,
-            "ens_name": "mozvane.eth"
-          }
-        ]
+        "holder_count": 0,
+        "circulating_copies": 0,
+        "top_holders": [],
+        "holders": []
       },
       "minted_at": "2026-05-29T03:41:47+00:00",
       "is_1_of_1": false,
@@ -2866,7 +2836,7 @@
           }
         ]
       },
-      "minted_at": "2026-05-30T05:00:59+00:00",
+      "minted_at": null,
       "is_1_of_1": true,
       "award_category": "trillion_club",
       "unclaimed_or_available": false,

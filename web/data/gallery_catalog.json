@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:58:05.106694+00:00",
+  "generated_at": "2026-12-09T23:00:09.205722+00:00",
   "source": "gallery_catalog",
   "collection": {
     "slug": "dacommunity-archive",
@@ -22,7 +22,7 @@
     "total_sales": 2,
     "total_volume": 0.005,
     "piece_count": 65,
-    "listed_count": 6
+    "listed_count": 5
   },
   "wallet_index_file": "wallet_index.json",
   "items": [
@@ -4522,12 +4522,8 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/base/0x64c30f84ed17e45e349b25c9dc02d7d2fd8081b1/3",
       "opensea_image_url": null,
-      "listed": true,
-      "listing": {
-        "amount_eth": 0.0025,
-        "currency": "ETH",
-        "status": "ACTIVE"
-      },
+      "listed": false,
+      "listing": null,
       "owners": {
         "holder_count": 4,
         "circulating_copies": 7,
