@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:23:12.194565+00:00",
+  "generated_at": "2026-12-16T03:25:53.954878+00:00",
   "source": "hats_n_dacats_catalog",
   "collection": {
     "id": "hats-n-dacats",
@@ -27,7 +27,7 @@
     "total_sales": 62,
     "total_volume": 0.9525,
     "piece_count": 137,
-    "listed_count": 32,
+    "listed_count": 25,
     "one_of_ones": 137
   },
   "items": [
@@ -713,12 +713,8 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xb28bf43bfea91c15d36100b3f0d56b0a5eea2180/154",
       "opensea_image_url": "https://i2c.seadn.io/ethereum/0xb28bf43bfea91c15d36100b3f0d56b0a5eea2180/8fd3cc39bd3c8476e5346519269d2e/368fd3cc39bd3c8476e5346519269d2e.png",
-      "listed": true,
-      "listing": {
-        "amount_eth": 0.0185,
-        "currency": "ETH",
-        "status": "ACTIVE"
-      },
+      "listed": false,
+      "listing": null,
       "owners": {
         "holder_count": 0,
         "circulating_copies": 0,
@@ -860,12 +856,8 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xb28bf43bfea91c15d36100b3f0d56b0a5eea2180/152",
       "opensea_image_url": "https://i2c.seadn.io/ethereum/0xb28bf43bfea91c15d36100b3f0d56b0a5eea2180/660bfdb90fa8244f862ff2c93b8f93/41660bfdb90fa8244f862ff2c93b8f93.png",
-      "listed": true,
-      "listing": {
-        "amount_eth": 0.0185,
-        "currency": "ETH",
-        "status": "ACTIVE"
-      },
+      "listed": false,
+      "listing": null,
       "owners": {
         "holder_count": 0,
         "circulating_copies": 0,
@@ -923,12 +915,8 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xb28bf43bfea91c15d36100b3f0d56b0a5eea2180/151",
       "opensea_image_url": "https://i2c.seadn.io/ethereum/0xb28bf43bfea91c15d36100b3f0d56b0a5eea2180/e9f6346220f1641f8ccec44c319316/87e9f6346220f1641f8ccec44c319316.png",
-      "listed": true,
-      "listing": {
-        "amount_eth": 0.0185,
-        "currency": "ETH",
-        "status": "ACTIVE"
-      },
+      "listed": false,
+      "listing": null,
       "owners": {
         "holder_count": 0,
         "circulating_copies": 0,
@@ -1070,12 +1058,8 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xb28bf43bfea91c15d36100b3f0d56b0a5eea2180/149",
       "opensea_image_url": "https://i2c.seadn.io/ethereum/0xb28bf43bfea91c15d36100b3f0d56b0a5eea2180/8a018ff1e53bad730160ace404f13f/9e8a018ff1e53bad730160ace404f13f.png",
-      "listed": true,
-      "listing": {
-        "amount_eth": 0.0185,
-        "currency": "ETH",
-        "status": "ACTIVE"
-      },
+      "listed": false,
+      "listing": null,
       "owners": {
         "holder_count": 0,
         "circulating_copies": 0,
@@ -1301,12 +1285,8 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xb28bf43bfea91c15d36100b3f0d56b0a5eea2180/146",
       "opensea_image_url": "https://i2c.seadn.io/ethereum/0xb28bf43bfea91c15d36100b3f0d56b0a5eea2180/aebd800203b39165831767966132a0/61aebd800203b39165831767966132a0.png",
-      "listed": true,
-      "listing": {
-        "amount_eth": 0.0185,
-        "currency": "ETH",
-        "status": "ACTIVE"
-      },
+      "listed": false,
+      "listing": null,
       "owners": {
         "holder_count": 0,
         "circulating_copies": 0,
@@ -1364,12 +1344,8 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xb28bf43bfea91c15d36100b3f0d56b0a5eea2180/145",
       "opensea_image_url": "https://i2c.seadn.io/ethereum/0xb28bf43bfea91c15d36100b3f0d56b0a5eea2180/5f78c9a9e216e208b719797b39b101/6f5f78c9a9e216e208b719797b39b101.png",
-      "listed": true,
-      "listing": {
-        "amount_eth": 0.0185,
-        "currency": "ETH",
-        "status": "ACTIVE"
-      },
+      "listed": false,
+      "listing": null,
       "owners": {
         "holder_count": 0,
         "circulating_copies": 0,
@@ -1427,12 +1403,8 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xb28bf43bfea91c15d36100b3f0d56b0a5eea2180/144",
       "opensea_image_url": "https://i2c.seadn.io/ethereum/0xb28bf43bfea91c15d36100b3f0d56b0a5eea2180/ae35f0b598a420fe63c4e3bf2862fa/91ae35f0b598a420fe63c4e3bf2862fa.png",
-      "listed": true,
-      "listing": {
-        "amount_eth": 0.0185,
-        "currency": "ETH",
-        "status": "ACTIVE"
-      },
+      "listed": false,
+      "listing": null,
       "owners": {
         "holder_count": 0,
         "circulating_copies": 0,
