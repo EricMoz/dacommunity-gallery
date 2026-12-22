@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T17:34:08.342974+00:00",
+  "generated_at": "2026-12-22T15:34:40.478117+00:00",
   "source": "badges_catalog",
   "collection": {
     "slug": "badges",
@@ -1672,7 +1672,7 @@
           }
         ]
       },
-      "minted_at": null,
+      "minted_at": "2026-05-29T00:27:23+00:00",
       "is_1_of_1": true,
       "award_category": "trillion_club",
       "unclaimed_or_available": false,
@@ -2021,7 +2021,7 @@
           }
         ]
       },
-      "minted_at": "2026-05-29T03:50:47+00:00",
+      "minted_at": "2026-05-29T03:41:47+00:00",
       "is_1_of_1": false,
       "award_category": "trillion_club",
       "unclaimed_or_available": false,
@@ -2156,7 +2156,7 @@
           }
         ]
       },
-      "minted_at": null,
+      "minted_at": "2026-05-29T03:41:47+00:00",
       "is_1_of_1": true,
       "award_category": "trillion_club",
       "unclaimed_or_available": false,
@@ -2185,42 +2185,10 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 3,
-        "circulating_copies": 3,
-        "top_holders": [
-          {
-            "address": "0xcba66b48a1c9e3b104b1fb0caa57c026926deafe",
-            "quantity": 1,
-            "ens_name": "mozvane.eth"
-          },
-          {
-            "address": "0xc553593cd4bfd114ffe80cf8a628cc12b841b327",
-            "quantity": 1,
-            "ens_name": "daforeman.eth"
-          },
-          {
-            "address": "0xb7150ba28ddf3680975fae75ac493559d05f784a",
-            "quantity": 1,
-            "ens_name": "dabaker.eth"
-          }
-        ],
-        "holders": [
-          {
-            "address": "0xcba66b48a1c9e3b104b1fb0caa57c026926deafe",
-            "quantity": 1,
-            "ens_name": "mozvane.eth"
-          },
-          {
-            "address": "0xc553593cd4bfd114ffe80cf8a628cc12b841b327",
-            "quantity": 1,
-            "ens_name": "daforeman.eth"
-          },
-          {
-            "address": "0xb7150ba28ddf3680975fae75ac493559d05f784a",
-            "quantity": 1,
-            "ens_name": "dabaker.eth"
-          }
-        ]
+        "holder_count": 0,
+        "circulating_copies": 0,
+        "top_holders": [],
+        "holders": []
       },
       "minted_at": "2026-05-30T08:45:59+00:00",
       "is_1_of_1": false,
@@ -2774,7 +2742,7 @@
           }
         ]
       },
-      "minted_at": "2026-07-28T04:12:59+00:00",
+      "minted_at": null,
       "is_1_of_1": true,
       "award_category": "trillion_club",
       "unclaimed_or_available": false,
@@ -3191,7 +3159,7 @@
           }
         ]
       },
-      "minted_at": "2026-05-28T04:36:23+00:00",
+      "minted_at": "2026-05-28T04:18:11+00:00",
       "is_1_of_1": false,
       "award_category": "trillion_club",
       "unclaimed_or_available": false,
@@ -3374,7 +3342,7 @@
           }
         ]
       },
-      "minted_at": null,
+      "minted_at": "2026-05-28T04:18:11+00:00",
       "is_1_of_1": true,
       "award_category": "trillion_club",
       "unclaimed_or_available": false,
@@ -3700,7 +3668,7 @@
           }
         ]
       },
-      "minted_at": null,
+      "minted_at": "2026-07-07T10:23:23+00:00",
       "is_1_of_1": false,
       "award_category": "100_billion_club",
       "unclaimed_or_available": false,
@@ -3829,7 +3797,7 @@
           }
         ]
       },
-      "minted_at": "2026-05-31T12:03:35+00:00",
+      "minted_at": null,
       "is_1_of_1": true,
       "award_category": "collector_cat",
       "unclaimed_or_available": false,
@@ -3857,10 +3825,85 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 0,
-        "circulating_copies": 0,
-        "top_holders": [],
-        "holders": []
+        "holder_count": 10,
+        "circulating_copies": 10,
+        "top_holders": [
+          {
+            "address": "0xdf7c2ea52e52d6662e2c9e05c43b2b74b60a6868",
+            "quantity": 1,
+            "ens_name": "dabeezy.eth"
+          },
+          {
+            "address": "0xde2b0abc3e2aa8100a2557f5142993c3aa18a2f1",
+            "quantity": 1
+          },
+          {
+            "address": "0xdc6b8282de4b9d7840b4b9dbb35fcc5c3a97e684",
+            "quantity": 1,
+            "ens_name": "saphoroth.eth"
+          },
+          {
+            "address": "0xd5a9b59822c9f0144df9d6bd7050b69982d8bca3",
+            "quantity": 1,
+            "ens_name": "kingsi.eth"
+          },
+          {
+            "address": "0xd307f028d96ab495c41440ca20730feb8ab8b0f9",
+            "quantity": 1,
+            "ens_name": "dacatstudios.eth"
+          }
+        ],
+        "holders": [
+          {
+            "address": "0xdf7c2ea52e52d6662e2c9e05c43b2b74b60a6868",
+            "quantity": 1,
+            "ens_name": "dabeezy.eth"
+          },
+          {
+            "address": "0xde2b0abc3e2aa8100a2557f5142993c3aa18a2f1",
+            "quantity": 1
+          },
+          {
+            "address": "0xdc6b8282de4b9d7840b4b9dbb35fcc5c3a97e684",
+            "quantity": 1,
+            "ens_name": "saphoroth.eth"
+          },
+          {
+            "address": "0xd5a9b59822c9f0144df9d6bd7050b69982d8bca3",
+            "quantity": 1,
+            "ens_name": "kingsi.eth"
+          },
+          {
+            "address": "0xd307f028d96ab495c41440ca20730feb8ab8b0f9",
+            "quantity": 1,
+            "ens_name": "dacatstudios.eth"
+          },
+          {
+            "address": "0xd0c8c2761882b314b1d552747167189f8f0a5b38",
+            "quantity": 1,
+            "ens_name": "dbcrypto.eth"
+          },
+          {
+            "address": "0xcba66b48a1c9e3b104b1fb0caa57c026926deafe",
+            "quantity": 1,
+            "ens_name": "mozvane.eth"
+          },
+          {
+            "address": "0x94ff0ec6ce56b65541f6a4763d35caf51db29821",
+            "quantity": 1,
+            "ens_name": "dagato.eth"
+          },
+          {
+            "address": "0x7614bc6c7439f2c9dab8993ad19abdee69bf6f91",
+            "quantity": 1,
+            "ens_name": "cryptlos.eth"
+          },
+          {
+            "address": "0x3b2c662b13d30b7b54bd9070e345b99b0903ed46",
+            "quantity": 1,
+            "ens_name": "dabronk.eth"
+          }
+        ]
       },
       "minted_at": "2026-06-11T02:07:35+00:00",
       "is_1_of_1": true,
@@ -4032,7 +4075,7 @@
           }
         ]
       },
-      "minted_at": "2026-06-04T02:05:59+00:00",
+      "minted_at": null,
       "is_1_of_1": true,
       "award_category": "trillion_club",
       "unclaimed_or_available": false,
