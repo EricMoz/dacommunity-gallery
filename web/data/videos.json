@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-11-07",
+  "updated": "2026-12-22",
   "featuredStrategy": "Streaming-style row: one entry point per series (ep 1 or lead trailer). Hub row series is Characters / Crossovers / etc. Optional storyArc (e.g. mozvane, the-contractor) groups episodes for Series up-next so arcs play back-to-back; Random still uses the full main catalog. Shorts stay on the bottom rail and never enter the modal pool. Featured row max 6 — swap titles rather than grow the rail. Characters + Crossovers sort newest-first (releasedAt, then sortOrder).",
   "featuredIds": [
     "mozvane-ep3-the-impound",
@@ -385,6 +385,23 @@
       "sortOrder": 2,
       "featuredPick": true,
       "featuredOrder": 6
+    },
+    {
+      "id": "green-beneath-the-snow",
+      "title": "Green Beneath the Snow",
+      "youtubeId": "fuggo40NDj0",
+      "series": "Crossovers",
+      "type": "Music Video",
+      "creator": "Mozvane × DaBeezy",
+      "creatorChannel": "daBeezy1",
+      "description": "Green Beneath the Snow. An original song by Mozvane. Follow the story of a moonlighting street performer as he makes a last-ditch effort to find the perfect gift for the one who makes winter a little bit warmer.",
+      "whatItIs": "Music video. Original song by Mozvane, filmed by DaBeezy.",
+      "releaseDate": "December 2026",
+      "releasedAt": "2026-12-16",
+      "thumbnail": "https://i.ytimg.com/vi/fuggo40NDj0/hqdefault.jpg",
+      "duration": "3:59",
+      "filterCategory": "crossovers",
+      "sortOrder": 0
     },
     {
       "id": "dagato-blessless",
