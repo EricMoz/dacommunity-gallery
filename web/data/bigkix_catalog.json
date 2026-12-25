@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:20:08.398053+00:00",
+  "generated_at": "2026-12-25T15:26:22.224892+00:00",
   "source": "bigkix_catalog",
   "collection": {
     "id": "bigkix",
@@ -20,7 +20,7 @@
     "contract_name": "BIG KIX",
     "floor_eth": 0.0001,
     "floor_symbol": "ETH",
-    "num_owners": 27,
+    "num_owners": 28,
     "total_sales": 31,
     "total_volume": 0.0060176299999999995,
     "piece_count": 24,
@@ -40,8 +40,8 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 20,
-        "circulating_copies": 22,
+        "holder_count": 21,
+        "circulating_copies": 23,
         "top_holders": [
           {
             "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
@@ -138,6 +138,10 @@
             "quantity": 1
           },
           {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
+          },
+          {
             "address": "0x3b2c662b13d30b7b54bd9070e345b99b0903ed46",
             "quantity": 1
           },
@@ -149,9 +153,9 @@
         "creator_excluded": true,
         "latest_change": {
           "type": "transfer",
-          "at": "2026-10-08T04:56:11+00:00",
+          "at": "2026-12-24T20:43:59+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0x91bebf482b1186d05263a98c68c5ab3f5ff8287f",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
           "quantity": 1
         }
       },
@@ -159,6 +163,13 @@
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #024 - DACAT  MEME - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:43:59+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "transfer",
           "at": "2026-10-08T04:56:11+00:00",
@@ -238,13 +249,6 @@
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0x1bc5366afd535fcbfb2f7b054b3547167bdaf4d1",
           "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-20T13:51:23+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0x3b2c662b13d30b7b54bd9070e345b99b0903ed46",
-          "quantity": 1
         }
       ]
     },
@@ -261,8 +265,8 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 12,
-        "circulating_copies": 12,
+        "holder_count": 13,
+        "circulating_copies": 13,
         "top_holders": [
           {
             "address": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
@@ -331,6 +335,10 @@
             "quantity": 1
           },
           {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
+          },
+          {
             "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
             "quantity": 1
           }
@@ -338,9 +346,9 @@
         "creator_excluded": true,
         "latest_change": {
           "type": "transfer",
-          "at": "2026-08-08T23:43:47+00:00",
+          "at": "2026-12-24T20:43:23+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xe662dab1b7f3b743e6e28a2e8462185639c8c4ef",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
           "quantity": 1
         }
       },
@@ -348,6 +356,13 @@
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #023 - TARG - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:43:23+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "transfer",
           "at": "2026-08-08T23:43:47+00:00",
@@ -426,13 +441,6 @@
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0x94ff0ec6ce56b65541f6a4763d35caf51db29821",
           "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T02:40:47+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xcba66b48a1c9e3b104b1fb0caa57c026926deafe",
-          "quantity": 1
         }
       ]
     },
@@ -449,8 +457,8 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 11,
-        "circulating_copies": 11,
+        "holder_count": 12,
+        "circulating_copies": 12,
         "top_holders": [
           {
             "address": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
@@ -515,16 +523,20 @@
             "quantity": 1
           },
           {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
+          },
+          {
             "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
             "quantity": 1
           }
         ],
         "creator_excluded": true,
         "latest_change": {
-          "type": "sale",
-          "at": "2026-08-08T21:42:35+00:00",
+          "type": "transfer",
+          "at": "2026-12-24T20:42:47+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
           "quantity": 1
         }
       },
@@ -532,6 +544,13 @@
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #022 - CELESTE  - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:42:47+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "sale",
           "at": "2026-08-08T21:42:35+00:00",
@@ -609,13 +628,6 @@
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0xd5a9b59822c9f0144df9d6bd7050b69982d8bca3",
           "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-18T23:12:11+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xd307f028d96ab495c41440ca20730feb8ab8b0f9",
-          "quantity": 1
         }
       ]
     },
@@ -632,8 +644,8 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 12,
-        "circulating_copies": 12,
+        "holder_count": 13,
+        "circulating_copies": 13,
         "top_holders": [
           {
             "address": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
@@ -702,6 +714,10 @@
             "quantity": 1
           },
           {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
+          },
+          {
             "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
             "quantity": 1
           }
@@ -709,9 +725,9 @@
         "creator_excluded": true,
         "latest_change": {
           "type": "transfer",
-          "at": "2026-08-08T21:42:35+00:00",
+          "at": "2026-12-24T20:41:47+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
           "quantity": 1
         }
       },
@@ -719,6 +735,13 @@
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #021 - CATBOT - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:41:47+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "transfer",
           "at": "2026-08-08T21:42:35+00:00",
@@ -796,13 +819,6 @@
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0x94ff0ec6ce56b65541f6a4763d35caf51db29821",
           "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T02:35:47+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xcba66b48a1c9e3b104b1fb0caa57c026926deafe",
-          "quantity": 1
         }
       ]
     },
@@ -819,8 +835,8 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 12,
-        "circulating_copies": 13,
+        "holder_count": 13,
+        "circulating_copies": 14,
         "top_holders": [
           {
             "address": "0xd5a9b59822c9f0144df9d6bd7050b69982d8bca3",
@@ -889,6 +905,10 @@
             "quantity": 1
           },
           {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
+          },
+          {
             "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
             "quantity": 1
           }
@@ -896,9 +916,9 @@
         "creator_excluded": true,
         "latest_change": {
           "type": "transfer",
-          "at": "2026-08-08T21:42:35+00:00",
+          "at": "2026-12-24T20:40:59+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
           "quantity": 1
         }
       },
@@ -906,6 +926,13 @@
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #020 - DACAT KID - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:40:59+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "transfer",
           "at": "2026-08-08T21:42:35+00:00",
@@ -983,13 +1010,6 @@
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0x94ff0ec6ce56b65541f6a4763d35caf51db29821",
           "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T07:01:35+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xcba66b48a1c9e3b104b1fb0caa57c026926deafe",
-          "quantity": 1
         }
       ]
     },
@@ -1006,8 +1026,8 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 12,
-        "circulating_copies": 12,
+        "holder_count": 13,
+        "circulating_copies": 13,
         "top_holders": [
           {
             "address": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
@@ -1076,16 +1096,20 @@
             "quantity": 1
           },
           {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
+          },
+          {
             "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
             "quantity": 1
           }
         ],
         "creator_excluded": true,
         "latest_change": {
-          "type": "sale",
-          "at": "2026-08-08T21:42:35+00:00",
+          "type": "transfer",
+          "at": "2026-12-24T20:39:59+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
           "quantity": 1
         }
       },
@@ -1093,6 +1117,13 @@
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #019 - GENERAL GRIN - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:39:59+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "sale",
           "at": "2026-08-08T21:42:35+00:00",
@@ -1170,13 +1201,6 @@
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0x94ff0ec6ce56b65541f6a4763d35caf51db29821",
           "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T06:56:11+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xcba66b48a1c9e3b104b1fb0caa57c026926deafe",
-          "quantity": 1
         }
       ]
     },
@@ -1193,8 +1217,8 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 15,
-        "circulating_copies": 17,
+        "holder_count": 16,
+        "circulating_copies": 18,
         "top_holders": [
           {
             "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
@@ -1277,14 +1301,18 @@
           {
             "address": "0x4e822f0773a16e862d185853e8b4131a9a922deb",
             "quantity": 1
+          },
+          {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
           }
         ],
         "creator_excluded": true,
         "latest_change": {
           "type": "transfer",
-          "at": "2026-10-08T04:56:59+00:00",
+          "at": "2026-12-24T20:39:23+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0x91bebf482b1186d05263a98c68c5ab3f5ff8287f",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
           "quantity": 1
         }
       },
@@ -1292,6 +1320,13 @@
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #018- DACAT MOVIE - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:39:23+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "transfer",
           "at": "2026-10-08T04:56:59+00:00",
@@ -1371,13 +1406,6 @@
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0x7614bc6c7439f2c9dab8993ad19abdee69bf6f91",
           "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T08:22:11+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xc553593cd4bfd114ffe80cf8a628cc12b841b327",
-          "quantity": 1
         }
       ]
     },
@@ -1394,8 +1422,8 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 12,
-        "circulating_copies": 13,
+        "holder_count": 13,
+        "circulating_copies": 14,
         "top_holders": [
           {
             "address": "0xd307f028d96ab495c41440ca20730feb8ab8b0f9",
@@ -1464,6 +1492,10 @@
             "quantity": 1
           },
           {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
+          },
+          {
             "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
             "quantity": 1
           }
@@ -1471,9 +1503,9 @@
         "creator_excluded": true,
         "latest_change": {
           "type": "transfer",
-          "at": "2026-08-08T23:46:35+00:00",
+          "at": "2026-12-24T20:38:23+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xe662dab1b7f3b743e6e28a2e8462185639c8c4ef",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
           "quantity": 1
         }
       },
@@ -1481,6 +1513,13 @@
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #017 - UNCLE SAM - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:38:23+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "transfer",
           "at": "2026-08-08T23:46:35+00:00",
@@ -1559,13 +1598,6 @@
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0xdc6b8282de4b9d7840b4b9dbb35fcc5c3a97e684",
           "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T05:08:59+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xcba66b48a1c9e3b104b1fb0caa57c026926deafe",
-          "quantity": 1
         }
       ]
     },
@@ -1582,8 +1614,8 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 11,
-        "circulating_copies": 11,
+        "holder_count": 12,
+        "circulating_copies": 12,
         "top_holders": [
           {
             "address": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
@@ -1648,6 +1680,10 @@
             "quantity": 1
           },
           {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
+          },
+          {
             "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
             "quantity": 1
           }
@@ -1655,9 +1691,9 @@
         "creator_excluded": true,
         "latest_change": {
           "type": "transfer",
-          "at": "2026-08-08T21:42:35+00:00",
+          "at": "2026-12-24T20:37:47+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
           "quantity": 1
         }
       },
@@ -1665,6 +1701,13 @@
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #016 - ABRAHAM LINCOLN - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:37:47+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "transfer",
           "at": "2026-08-08T21:42:35+00:00",
@@ -1742,13 +1785,6 @@
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0xdf7c2ea52e52d6662e2c9e05c43b2b74b60a6868",
           "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T00:03:23+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0x94ff0ec6ce56b65541f6a4763d35caf51db29821",
-          "quantity": 1
         }
       ]
     },
@@ -1765,8 +1801,8 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 11,
-        "circulating_copies": 11,
+        "holder_count": 12,
+        "circulating_copies": 12,
         "top_holders": [
           {
             "address": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
@@ -1831,16 +1867,20 @@
             "quantity": 1
           },
           {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
+          },
+          {
             "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
             "quantity": 1
           }
         ],
         "creator_excluded": true,
         "latest_change": {
-          "type": "sale",
-          "at": "2026-08-08T21:42:35+00:00",
+          "type": "transfer",
+          "at": "2026-12-24T20:37:11+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
           "quantity": 1
         }
       },
@@ -1848,6 +1888,13 @@
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #015 - GEORGE WASHINGTON - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:37:11+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "sale",
           "at": "2026-08-08T21:42:35+00:00",
@@ -1925,13 +1972,6 @@
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0xdf7c2ea52e52d6662e2c9e05c43b2b74b60a6868",
           "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-20T23:55:47+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0x94ff0ec6ce56b65541f6a4763d35caf51db29821",
-          "quantity": 1
         }
       ]
     },
@@ -1948,8 +1988,8 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 11,
-        "circulating_copies": 12,
+        "holder_count": 12,
+        "circulating_copies": 13,
         "top_holders": [
           {
             "address": "0xcba66b48a1c9e3b104b1fb0caa57c026926deafe",
@@ -2014,16 +2054,20 @@
             "quantity": 1
           },
           {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
+          },
+          {
             "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
             "quantity": 1
           }
         ],
         "creator_excluded": true,
         "latest_change": {
-          "type": "sale",
-          "at": "2026-08-08T21:42:35+00:00",
+          "type": "transfer",
+          "at": "2026-12-24T20:36:35+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
           "quantity": 1
         }
       },
@@ -2031,6 +2075,13 @@
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #014 - EAGLE 250 - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:36:35+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "sale",
           "at": "2026-08-08T21:42:35+00:00",
@@ -2108,14 +2159,6 @@
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0xcba66b48a1c9e3b104b1fb0caa57c026926deafe",
           "quantity": 1
-        },
-        {
-          "type": "sale",
-          "at": "2026-07-21T02:36:35+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xcba66b48a1c9e3b104b1fb0caa57c026926deafe",
-          "quantity": 1,
-          "price_eth": null
         }
       ]
     },
@@ -2132,8 +2175,8 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 12,
-        "circulating_copies": 61,
+        "holder_count": 13,
+        "circulating_copies": 62,
         "top_holders": [
           {
             "address": "0xb7150ba28ddf3680975fae75ac493559d05f784a",
@@ -2204,14 +2247,18 @@
           {
             "address": "0x6376c6dbb1ce863f39ba3fa9530b3308104887aa",
             "quantity": 1
+          },
+          {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
           }
         ],
         "creator_excluded": true,
         "latest_change": {
           "type": "transfer",
-          "at": "2026-08-08T23:46:11+00:00",
+          "at": "2026-12-24T20:35:47+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xe662dab1b7f3b743e6e28a2e8462185639c8c4ef",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
           "quantity": 1
         }
       },
@@ -2219,6 +2266,13 @@
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #013 - THE BUREK GUY - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:35:47+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "transfer",
           "at": "2026-08-08T23:46:11+00:00",
@@ -2297,13 +2351,6 @@
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0xcba66b48a1c9e3b104b1fb0caa57c026926deafe",
           "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T07:33:11+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0x94ff0ec6ce56b65541f6a4763d35caf51db29821",
-          "quantity": 1
         }
       ]
     },
@@ -2320,8 +2367,8 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 13,
-        "circulating_copies": 13,
+        "holder_count": 14,
+        "circulating_copies": 14,
         "top_holders": [
           {
             "address": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
@@ -2394,16 +2441,20 @@
             "quantity": 1
           },
           {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
+          },
+          {
             "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
             "quantity": 1
           }
         ],
         "creator_excluded": true,
         "latest_change": {
-          "type": "sale",
-          "at": "2026-08-08T21:42:35+00:00",
+          "type": "transfer",
+          "at": "2026-12-24T20:34:59+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
           "quantity": 1
         }
       },
@@ -2411,6 +2462,13 @@
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #012 - RUSSELL COREY - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:34:59+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "sale",
           "at": "2026-08-08T21:42:35+00:00",
@@ -2488,13 +2546,6 @@
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0xcba66b48a1c9e3b104b1fb0caa57c026926deafe",
           "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T07:35:23+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0x94ff0ec6ce56b65541f6a4763d35caf51db29821",
-          "quantity": 1
         }
       ]
     },
@@ -2511,8 +2562,8 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 14,
-        "circulating_copies": 14,
+        "holder_count": 15,
+        "circulating_copies": 15,
         "top_holders": [
           {
             "address": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
@@ -2585,6 +2636,10 @@
             "quantity": 1
           },
           {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
+          },
+          {
             "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
             "quantity": 1
           },
@@ -2596,9 +2651,9 @@
         "creator_excluded": true,
         "latest_change": {
           "type": "transfer",
-          "at": "2026-08-08T21:42:35+00:00",
+          "at": "2026-12-24T20:34:11+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
           "quantity": 1
         }
       },
@@ -2606,6 +2661,13 @@
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #011 - COLLECTOR CAT - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:34:11+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "transfer",
           "at": "2026-08-08T21:42:35+00:00",
@@ -2683,13 +2745,6 @@
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0xdf7c2ea52e52d6662e2c9e05c43b2b74b60a6868",
           "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T07:45:11+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xcba66b48a1c9e3b104b1fb0caa57c026926deafe",
-          "quantity": 1
         }
       ]
     },
@@ -2706,8 +2761,8 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 13,
-        "circulating_copies": 13,
+        "holder_count": 14,
+        "circulating_copies": 14,
         "top_holders": [
           {
             "address": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
@@ -2780,16 +2835,20 @@
             "quantity": 1
           },
           {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
+          },
+          {
             "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
             "quantity": 1
           }
         ],
         "creator_excluded": true,
         "latest_change": {
-          "type": "sale",
-          "at": "2026-08-08T21:42:35+00:00",
+          "type": "transfer",
+          "at": "2026-12-24T20:33:23+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
           "quantity": 1
         }
       },
@@ -2797,6 +2856,13 @@
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #010 - KIXIE - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:33:23+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "sale",
           "at": "2026-08-08T21:42:35+00:00",
@@ -2874,13 +2940,6 @@
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0xdf7c2ea52e52d6662e2c9e05c43b2b74b60a6868",
           "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T07:44:23+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xcba66b48a1c9e3b104b1fb0caa57c026926deafe",
-          "quantity": 1
         }
       ]
     },
@@ -2897,8 +2956,8 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 13,
-        "circulating_copies": 13,
+        "holder_count": 14,
+        "circulating_copies": 14,
         "top_holders": [
           {
             "address": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
@@ -2971,16 +3030,20 @@
             "quantity": 1
           },
           {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
+          },
+          {
             "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
             "quantity": 1
           }
         ],
         "creator_excluded": true,
         "latest_change": {
-          "type": "sale",
-          "at": "2026-08-08T21:42:35+00:00",
+          "type": "transfer",
+          "at": "2026-12-24T20:31:59+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
           "quantity": 1
         }
       },
@@ -2988,6 +3051,13 @@
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #009 - SAL - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:31:59+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "sale",
           "at": "2026-08-08T21:42:35+00:00",
@@ -3065,13 +3135,6 @@
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0xdf7c2ea52e52d6662e2c9e05c43b2b74b60a6868",
           "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T07:25:59+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0x94ff0ec6ce56b65541f6a4763d35caf51db29821",
-          "quantity": 1
         }
       ]
     },
@@ -3088,8 +3151,8 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 14,
-        "circulating_copies": 23,
+        "holder_count": 15,
+        "circulating_copies": 24,
         "top_holders": [
           {
             "address": "0x6b41725261a39c52d3bc12fde51f53d5663c4d78",
@@ -3166,23 +3229,34 @@
             "quantity": 1
           },
           {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
+          },
+          {
             "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
             "quantity": 1
           }
         ],
         "creator_excluded": true,
         "latest_change": {
-          "type": "sale",
-          "at": "2026-08-08T21:44:11+00:00",
+          "type": "transfer",
+          "at": "2026-12-24T20:31:23+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0x6b41725261a39c52d3bc12fde51f53d5663c4d78",
-          "quantity": 10
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
         }
       },
       "minted_at": "2026-07-13T05:33:11+00:00",
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #008 - DINO - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:31:23+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "sale",
           "at": "2026-08-08T21:44:11+00:00",
@@ -3261,13 +3335,6 @@
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0xc553593cd4bfd114ffe80cf8a628cc12b841b327",
           "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T08:08:47+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xdc6b8282de4b9d7840b4b9dbb35fcc5c3a97e684",
-          "quantity": 1
         }
       ]
     },
@@ -3290,8 +3357,8 @@
         "total_eth": 0.0003
       },
       "owners": {
-        "holder_count": 13,
-        "circulating_copies": 13,
+        "holder_count": 14,
+        "circulating_copies": 14,
         "top_holders": [
           {
             "address": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
@@ -3364,6 +3431,10 @@
             "quantity": 1
           },
           {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
+          },
+          {
             "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
             "quantity": 1
           }
@@ -3371,9 +3442,9 @@
         "creator_excluded": true,
         "latest_change": {
           "type": "transfer",
-          "at": "2026-08-08T21:42:35+00:00",
+          "at": "2026-12-24T20:30:35+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
           "quantity": 1
         }
       },
@@ -3381,6 +3452,13 @@
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #007 - COYLE - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:30:35+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "transfer",
           "at": "2026-08-08T21:42:35+00:00",
@@ -3458,13 +3536,6 @@
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0x94ff0ec6ce56b65541f6a4763d35caf51db29821",
           "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T07:15:11+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xd5a9b59822c9f0144df9d6bd7050b69982d8bca3",
-          "quantity": 1
         }
       ]
     },
@@ -3478,197 +3549,6 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x2777184bde5371049f79c15ef6e557c676c53b3a/6",
       "opensea_image_url": "https://i2c.seadn.io/ethereum/0x2777184bde5371049f79c15ef6e557c676c53b3a/daaa7b378aface9a6dc14e767fe624/99daaa7b378aface9a6dc14e767fe624.jpeg",
-      "listed": false,
-      "listing": null,
-      "owners": {
-        "holder_count": 13,
-        "circulating_copies": 13,
-        "top_holders": [
-          {
-            "address": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
-            "quantity": 1
-          },
-          {
-            "address": "0xdf7c2ea52e52d6662e2c9e05c43b2b74b60a6868",
-            "quantity": 1
-          },
-          {
-            "address": "0xdc6b8282de4b9d7840b4b9dbb35fcc5c3a97e684",
-            "quantity": 1
-          },
-          {
-            "address": "0xd5a9b59822c9f0144df9d6bd7050b69982d8bca3",
-            "quantity": 1
-          },
-          {
-            "address": "0xd307f028d96ab495c41440ca20730feb8ab8b0f9",
-            "quantity": 1
-          }
-        ],
-        "holders": [
-          {
-            "address": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
-            "quantity": 1
-          },
-          {
-            "address": "0xdf7c2ea52e52d6662e2c9e05c43b2b74b60a6868",
-            "quantity": 1
-          },
-          {
-            "address": "0xdc6b8282de4b9d7840b4b9dbb35fcc5c3a97e684",
-            "quantity": 1
-          },
-          {
-            "address": "0xd5a9b59822c9f0144df9d6bd7050b69982d8bca3",
-            "quantity": 1
-          },
-          {
-            "address": "0xd307f028d96ab495c41440ca20730feb8ab8b0f9",
-            "quantity": 1
-          },
-          {
-            "address": "0xcba66b48a1c9e3b104b1fb0caa57c026926deafe",
-            "quantity": 1
-          },
-          {
-            "address": "0xc553593cd4bfd114ffe80cf8a628cc12b841b327",
-            "quantity": 1
-          },
-          {
-            "address": "0x94ff0ec6ce56b65541f6a4763d35caf51db29821",
-            "quantity": 1
-          },
-          {
-            "address": "0x7614bc6c7439f2c9dab8993ad19abdee69bf6f91",
-            "quantity": 1
-          },
-          {
-            "address": "0x6376c6dbb1ce863f39ba3fa9530b3308104887aa",
-            "quantity": 1
-          },
-          {
-            "address": "0x56d76e0dc85a0d03300128a52bc850be4baa6e7d",
-            "quantity": 1
-          },
-          {
-            "address": "0x4e822f0773a16e862d185853e8b4131a9a922deb",
-            "quantity": 1
-          },
-          {
-            "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
-            "quantity": 1
-          }
-        ],
-        "creator_excluded": true,
-        "latest_change": {
-          "type": "sale",
-          "at": "2026-08-08T21:42:35+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
-          "quantity": 1
-        }
-      },
-      "minted_at": "2026-07-13T03:19:59+00:00",
-      "collection_id": "bigkix",
-      "opensea_name": "BIG KIX #006 - SNAP - Season 1 - First Edition",
-      "recent_activity": [
-        {
-          "type": "sale",
-          "at": "2026-08-08T21:42:35+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
-          "quantity": 1,
-          "price_eth": null
-        },
-        {
-          "type": "transfer",
-          "at": "2026-08-08T21:42:35+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
-          "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-08-03T04:47:35+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0x4e822f0773a16e862d185853e8b4131a9a922deb",
-          "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-28T14:15:23+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
-          "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T13:28:47+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0x56d76e0dc85a0d03300128a52bc850be4baa6e7d",
-          "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T13:18:11+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0x6376c6dbb1ce863f39ba3fa9530b3308104887aa",
-          "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T13:03:23+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0x7614bc6c7439f2c9dab8993ad19abdee69bf6f91",
-          "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T08:36:23+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xc553593cd4bfd114ffe80cf8a628cc12b841b327",
-          "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T08:13:47+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xdc6b8282de4b9d7840b4b9dbb35fcc5c3a97e684",
-          "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T07:53:35+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xdf7c2ea52e52d6662e2c9e05c43b2b74b60a6868",
-          "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T07:26:35+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0x94ff0ec6ce56b65541f6a4763d35caf51db29821",
-          "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T07:17:23+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xd5a9b59822c9f0144df9d6bd7050b69982d8bca3",
-          "quantity": 1
-        }
-      ]
-    },
-    {
-      "token_id": "5",
-      "name": "BIG KIX #005 · BOGMIRE",
-      "display_name": "BIG KIX #005 · BOGMIRE",
-      "local_slug": "big-kix-005-bogmire",
-      "excerpt": "BOGMIRE is the ruthless leader of REPTILIX, a gang of reptile criminals operating in the shadows of the DACAT WORLD universe. Once a decorated soldier in the F…",
-      "image_url": "https://i2c.seadn.io/ethereum/0x2777184bde5371049f79c15ef6e557c676c53b3a/9c34b975422e5e860557ca995b2f9c/f19c34b975422e5e860557ca995b2f9c.jpeg",
-      "media_type": "image",
-      "opensea_url": "https://opensea.io/assets/ethereum/0x2777184bde5371049f79c15ef6e557c676c53b3a/5",
-      "opensea_image_url": "https://i2c.seadn.io/ethereum/0x2777184bde5371049f79c15ef6e557c676c53b3a/9c34b975422e5e860557ca995b2f9c/f19c34b975422e5e860557ca995b2f9c.jpeg",
       "listed": false,
       "listing": null,
       "owners": {
@@ -3746,6 +3626,205 @@
             "quantity": 1
           },
           {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
+          },
+          {
+            "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
+            "quantity": 1
+          }
+        ],
+        "creator_excluded": true,
+        "latest_change": {
+          "type": "transfer",
+          "at": "2026-12-24T20:29:47+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        }
+      },
+      "minted_at": "2026-07-13T03:19:59+00:00",
+      "collection_id": "bigkix",
+      "opensea_name": "BIG KIX #006 - SNAP - Season 1 - First Edition",
+      "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:29:47+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
+        {
+          "type": "sale",
+          "at": "2026-08-08T21:42:35+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
+          "quantity": 1,
+          "price_eth": null
+        },
+        {
+          "type": "transfer",
+          "at": "2026-08-08T21:42:35+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
+          "quantity": 1
+        },
+        {
+          "type": "transfer",
+          "at": "2026-08-03T04:47:35+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x4e822f0773a16e862d185853e8b4131a9a922deb",
+          "quantity": 1
+        },
+        {
+          "type": "transfer",
+          "at": "2026-07-28T14:15:23+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
+          "quantity": 1
+        },
+        {
+          "type": "transfer",
+          "at": "2026-07-21T13:28:47+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x56d76e0dc85a0d03300128a52bc850be4baa6e7d",
+          "quantity": 1
+        },
+        {
+          "type": "transfer",
+          "at": "2026-07-21T13:18:11+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x6376c6dbb1ce863f39ba3fa9530b3308104887aa",
+          "quantity": 1
+        },
+        {
+          "type": "transfer",
+          "at": "2026-07-21T13:03:23+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x7614bc6c7439f2c9dab8993ad19abdee69bf6f91",
+          "quantity": 1
+        },
+        {
+          "type": "transfer",
+          "at": "2026-07-21T08:36:23+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0xc553593cd4bfd114ffe80cf8a628cc12b841b327",
+          "quantity": 1
+        },
+        {
+          "type": "transfer",
+          "at": "2026-07-21T08:13:47+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0xdc6b8282de4b9d7840b4b9dbb35fcc5c3a97e684",
+          "quantity": 1
+        },
+        {
+          "type": "transfer",
+          "at": "2026-07-21T07:53:35+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0xdf7c2ea52e52d6662e2c9e05c43b2b74b60a6868",
+          "quantity": 1
+        },
+        {
+          "type": "transfer",
+          "at": "2026-07-21T07:26:35+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x94ff0ec6ce56b65541f6a4763d35caf51db29821",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "token_id": "5",
+      "name": "BIG KIX #005 · BOGMIRE",
+      "display_name": "BIG KIX #005 · BOGMIRE",
+      "local_slug": "big-kix-005-bogmire",
+      "excerpt": "BOGMIRE is the ruthless leader of REPTILIX, a gang of reptile criminals operating in the shadows of the DACAT WORLD universe. Once a decorated soldier in the F…",
+      "image_url": "https://i2c.seadn.io/ethereum/0x2777184bde5371049f79c15ef6e557c676c53b3a/9c34b975422e5e860557ca995b2f9c/f19c34b975422e5e860557ca995b2f9c.jpeg",
+      "media_type": "image",
+      "opensea_url": "https://opensea.io/assets/ethereum/0x2777184bde5371049f79c15ef6e557c676c53b3a/5",
+      "opensea_image_url": "https://i2c.seadn.io/ethereum/0x2777184bde5371049f79c15ef6e557c676c53b3a/9c34b975422e5e860557ca995b2f9c/f19c34b975422e5e860557ca995b2f9c.jpeg",
+      "listed": false,
+      "listing": null,
+      "owners": {
+        "holder_count": 15,
+        "circulating_copies": 15,
+        "top_holders": [
+          {
+            "address": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
+            "quantity": 1
+          },
+          {
+            "address": "0xdf7c2ea52e52d6662e2c9e05c43b2b74b60a6868",
+            "quantity": 1
+          },
+          {
+            "address": "0xdc6b8282de4b9d7840b4b9dbb35fcc5c3a97e684",
+            "quantity": 1
+          },
+          {
+            "address": "0xd5a9b59822c9f0144df9d6bd7050b69982d8bca3",
+            "quantity": 1
+          },
+          {
+            "address": "0xd307f028d96ab495c41440ca20730feb8ab8b0f9",
+            "quantity": 1
+          }
+        ],
+        "holders": [
+          {
+            "address": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
+            "quantity": 1
+          },
+          {
+            "address": "0xdf7c2ea52e52d6662e2c9e05c43b2b74b60a6868",
+            "quantity": 1
+          },
+          {
+            "address": "0xdc6b8282de4b9d7840b4b9dbb35fcc5c3a97e684",
+            "quantity": 1
+          },
+          {
+            "address": "0xd5a9b59822c9f0144df9d6bd7050b69982d8bca3",
+            "quantity": 1
+          },
+          {
+            "address": "0xd307f028d96ab495c41440ca20730feb8ab8b0f9",
+            "quantity": 1
+          },
+          {
+            "address": "0xcba66b48a1c9e3b104b1fb0caa57c026926deafe",
+            "quantity": 1
+          },
+          {
+            "address": "0xc553593cd4bfd114ffe80cf8a628cc12b841b327",
+            "quantity": 1
+          },
+          {
+            "address": "0x94ff0ec6ce56b65541f6a4763d35caf51db29821",
+            "quantity": 1
+          },
+          {
+            "address": "0x7614bc6c7439f2c9dab8993ad19abdee69bf6f91",
+            "quantity": 1
+          },
+          {
+            "address": "0x6376c6dbb1ce863f39ba3fa9530b3308104887aa",
+            "quantity": 1
+          },
+          {
+            "address": "0x56d76e0dc85a0d03300128a52bc850be4baa6e7d",
+            "quantity": 1
+          },
+          {
+            "address": "0x4e822f0773a16e862d185853e8b4131a9a922deb",
+            "quantity": 1
+          },
+          {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
+          },
+          {
             "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
             "quantity": 1
           },
@@ -3757,9 +3836,9 @@
         "creator_excluded": true,
         "latest_change": {
           "type": "transfer",
-          "at": "2026-08-08T21:42:35+00:00",
+          "at": "2026-12-24T20:28:59+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
           "quantity": 1
         }
       },
@@ -3767,6 +3846,13 @@
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #005 - BOGMIRE - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:28:59+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "transfer",
           "at": "2026-08-08T21:42:35+00:00",
@@ -3844,13 +3930,6 @@
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0x94ff0ec6ce56b65541f6a4763d35caf51db29821",
           "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T07:18:11+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xd5a9b59822c9f0144df9d6bd7050b69982d8bca3",
-          "quantity": 1
         }
       ]
     },
@@ -3867,8 +3946,8 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 15,
-        "circulating_copies": 15,
+        "holder_count": 16,
+        "circulating_copies": 16,
         "top_holders": [
           {
             "address": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
@@ -3945,6 +4024,10 @@
             "quantity": 1
           },
           {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
+          },
+          {
             "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
             "quantity": 1
           },
@@ -3956,9 +4039,9 @@
         "creator_excluded": true,
         "latest_change": {
           "type": "transfer",
-          "at": "2026-10-08T04:58:59+00:00",
+          "at": "2026-12-24T20:27:47+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0x91bebf482b1186d05263a98c68c5ab3f5ff8287f",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
           "quantity": 1
         }
       },
@@ -3966,6 +4049,13 @@
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #004- RUG PULL - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:27:47+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "transfer",
           "at": "2026-10-08T04:58:59+00:00",
@@ -4043,13 +4133,6 @@
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0xdc6b8282de4b9d7840b4b9dbb35fcc5c3a97e684",
           "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T07:56:35+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xdf7c2ea52e52d6662e2c9e05c43b2b74b60a6868",
-          "quantity": 1
         }
       ]
     },
@@ -4066,8 +4149,8 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 16,
-        "circulating_copies": 16,
+        "holder_count": 17,
+        "circulating_copies": 17,
         "top_holders": [
           {
             "address": "0xee2301b51d369b30031fa06b0367b0e8a8ba759f",
@@ -4144,6 +4227,10 @@
             "quantity": 1
           },
           {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
+          },
+          {
             "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
             "quantity": 1
           },
@@ -4159,9 +4246,9 @@
         "creator_excluded": true,
         "latest_change": {
           "type": "transfer",
-          "at": "2026-10-08T05:00:11+00:00",
+          "at": "2026-12-24T20:27:11+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0x91bebf482b1186d05263a98c68c5ab3f5ff8287f",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
           "quantity": 1
         }
       },
@@ -4169,6 +4256,13 @@
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #003 - SCAMURAI - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:27:11+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "transfer",
           "at": "2026-10-08T05:00:11+00:00",
@@ -4246,13 +4340,6 @@
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0xdc6b8282de4b9d7840b4b9dbb35fcc5c3a97e684",
           "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T07:57:35+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xdf7c2ea52e52d6662e2c9e05c43b2b74b60a6868",
-          "quantity": 1
         }
       ]
     },
@@ -4269,8 +4356,8 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 22,
-        "circulating_copies": 25,
+        "holder_count": 23,
+        "circulating_copies": 26,
         "top_holders": [
           {
             "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
@@ -4371,6 +4458,10 @@
             "quantity": 1
           },
           {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
+          },
+          {
             "address": "0x3b2c662b13d30b7b54bd9070e345b99b0903ed46",
             "quantity": 1
           },
@@ -4386,9 +4477,9 @@
         "creator_excluded": true,
         "latest_change": {
           "type": "transfer",
-          "at": "2026-10-08T04:58:11+00:00",
+          "at": "2026-12-24T20:25:23+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0x91bebf482b1186d05263a98c68c5ab3f5ff8287f",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
           "quantity": 1
         }
       },
@@ -4396,6 +4487,13 @@
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #002 - PAPERHANDS - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:25:23+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "transfer",
           "at": "2026-10-08T04:58:11+00:00",
@@ -4475,14 +4573,6 @@
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0x0dd0c02cd48b1d1f6582c032e51cfd20f933cac4",
           "quantity": 1
-        },
-        {
-          "type": "sale",
-          "at": "2026-07-20T20:20:23+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xd5a9b59822c9f0144df9d6bd7050b69982d8bca3",
-          "quantity": 1,
-          "price_eth": null
         }
       ]
     },
@@ -4499,8 +4589,8 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 24,
-        "circulating_copies": 26,
+        "holder_count": 25,
+        "circulating_copies": 27,
         "top_holders": [
           {
             "address": "0x27758e900989bbcb4e2a6c59cc90756d7afe01fc",
@@ -4609,6 +4699,10 @@
             "quantity": 1
           },
           {
+            "address": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+            "quantity": 1
+          },
+          {
             "address": "0x3b2c662b13d30b7b54bd9070e345b99b0903ed46",
             "quantity": 1
           },
@@ -4624,9 +4718,9 @@
         "creator_excluded": true,
         "latest_change": {
           "type": "transfer",
-          "at": "2026-10-08T04:55:11+00:00",
+          "at": "2026-12-24T20:24:23+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0x91bebf482b1186d05263a98c68c5ab3f5ff8287f",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
           "quantity": 1
         }
       },
@@ -4634,6 +4728,13 @@
       "collection_id": "bigkix",
       "opensea_name": "BIG KIX #001 - DACAT - Season 1 - First Edition",
       "recent_activity": [
+        {
+          "type": "transfer",
+          "at": "2026-12-24T20:24:23+00:00",
+          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
+          "to": "0x45c40c45acae24900ccf6629b0b107aaeef31b88",
+          "quantity": 1
+        },
         {
           "type": "transfer",
           "at": "2026-10-08T04:55:11+00:00",
@@ -4712,13 +4813,6 @@
           "at": "2026-07-21T13:24:59+00:00",
           "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
           "to": "0x56d76e0dc85a0d03300128a52bc850be4baa6e7d",
-          "quantity": 1
-        },
-        {
-          "type": "transfer",
-          "at": "2026-07-21T09:10:23+00:00",
-          "from": "0xa6d5c9602a49afddff9873cf51db2991dec2c9ee",
-          "to": "0xaeee99d7f45dcf84e54f51c54b04e23a6d1c4b92",
           "quantity": 1
         }
       ]
