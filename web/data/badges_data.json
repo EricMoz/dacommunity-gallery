@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:05:00.173744+00:00",
+  "generated_at": "2026-12-28T18:31:08.012789+00:00",
   "source": "mints_created_by_wallet_on_ethereum_after_cutoff",
   "cutoff_date": "2026-05-20",
   "collection": {
@@ -4100,7 +4100,7 @@
           }
         ]
       },
-      "minted_at": null,
+      "minted_at": "2026-06-21T05:35:47+00:00",
       "is_1_of_1": true,
       "edition_size": 1,
       "award_category": "dalegend_line",
