@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:59:50.589300+00:00",
+  "generated_at": "2027-01-01T16:21:51.611584+00:00",
   "source": "dagato_agency_catalog",
   "collection": {
     "id": "dagato-agency",
@@ -22,7 +22,7 @@
     "floor_symbol": "ETH",
     "num_owners": 22,
     "total_sales": 86,
-    "total_volume": 0.43000000000000005,
+    "total_volume": 0.42980335916514867,
     "piece_count": 15,
     "edition_count": 86,
     "case_file_count": 86,
@@ -46,7 +46,7 @@
         "floor_eth": 99.999,
         "floor_symbol": "ETH",
         "total_sales": 33,
-        "total_volume": 0.165,
+        "total_volume": 0.16480335916514866,
         "case_file_count": 33,
         "piece_count": 5,
         "listed_count": 1,

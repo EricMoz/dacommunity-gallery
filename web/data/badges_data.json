@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:01:21.916055+00:00",
+  "generated_at": "2027-01-01T16:23:27.738525+00:00",
   "source": "mints_created_by_wallet_on_ethereum_after_cutoff",
   "cutoff_date": "2026-05-20",
   "collection": {
@@ -2961,42 +2961,10 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 3,
-        "circulating_copies": 3,
-        "top_holders": [
-          {
-            "address": "0xd5a9b59822c9f0144df9d6bd7050b69982d8bca3",
-            "quantity": 1,
-            "ens_name": "kingsi.eth"
-          },
-          {
-            "address": "0xd0c8c2761882b314b1d552747167189f8f0a5b38",
-            "quantity": 1,
-            "ens_name": "dbcrypto.eth"
-          },
-          {
-            "address": "0x72e48f0ac64a61d62ba7b7aa8fdf1a767009b0da",
-            "quantity": 1,
-            "ens_name": "south-florida.eth"
-          }
-        ],
-        "holders": [
-          {
-            "address": "0xd5a9b59822c9f0144df9d6bd7050b69982d8bca3",
-            "quantity": 1,
-            "ens_name": "kingsi.eth"
-          },
-          {
-            "address": "0xd0c8c2761882b314b1d552747167189f8f0a5b38",
-            "quantity": 1,
-            "ens_name": "dbcrypto.eth"
-          },
-          {
-            "address": "0x72e48f0ac64a61d62ba7b7aa8fdf1a767009b0da",
-            "quantity": 1,
-            "ens_name": "south-florida.eth"
-          }
-        ]
+        "holder_count": 0,
+        "circulating_copies": 0,
+        "top_holders": [],
+        "holders": []
       },
       "minted_at": "2026-05-29T11:03:59+00:00",
       "is_1_of_1": false,
