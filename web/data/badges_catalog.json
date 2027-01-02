@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:23:27.738525+00:00",
+  "generated_at": "2027-01-02T15:05:37.936489+00:00",
   "source": "badges_catalog",
   "collection": {
     "slug": "badges",
@@ -2388,22 +2388,10 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 1,
-        "circulating_copies": 1,
-        "top_holders": [
-          {
-            "address": "0x4ff3ba0c7b39f57fc934c014e8c796f1efb44043",
-            "quantity": 1,
-            "ens_name": "chadalac666.eth"
-          }
-        ],
-        "holders": [
-          {
-            "address": "0x4ff3ba0c7b39f57fc934c014e8c796f1efb44043",
-            "quantity": 1,
-            "ens_name": "chadalac666.eth"
-          }
-        ]
+        "holder_count": 0,
+        "circulating_copies": 0,
+        "top_holders": [],
+        "holders": []
       },
       "minted_at": "2026-05-29T13:42:35+00:00",
       "is_1_of_1": false,
@@ -2941,10 +2929,42 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 0,
-        "circulating_copies": 0,
-        "top_holders": [],
-        "holders": []
+        "holder_count": 3,
+        "circulating_copies": 3,
+        "top_holders": [
+          {
+            "address": "0xd5a9b59822c9f0144df9d6bd7050b69982d8bca3",
+            "quantity": 1,
+            "ens_name": "kingsi.eth"
+          },
+          {
+            "address": "0xd0c8c2761882b314b1d552747167189f8f0a5b38",
+            "quantity": 1,
+            "ens_name": "dbcrypto.eth"
+          },
+          {
+            "address": "0x72e48f0ac64a61d62ba7b7aa8fdf1a767009b0da",
+            "quantity": 1,
+            "ens_name": "south-florida.eth"
+          }
+        ],
+        "holders": [
+          {
+            "address": "0xd5a9b59822c9f0144df9d6bd7050b69982d8bca3",
+            "quantity": 1,
+            "ens_name": "kingsi.eth"
+          },
+          {
+            "address": "0xd0c8c2761882b314b1d552747167189f8f0a5b38",
+            "quantity": 1,
+            "ens_name": "dbcrypto.eth"
+          },
+          {
+            "address": "0x72e48f0ac64a61d62ba7b7aa8fdf1a767009b0da",
+            "quantity": 1,
+            "ens_name": "south-florida.eth"
+          }
+        ]
       },
       "minted_at": "2026-05-29T11:03:59+00:00",
       "is_1_of_1": false,
@@ -3112,52 +3132,10 @@
       "listed": false,
       "listing": null,
       "owners": {
-        "holder_count": 4,
-        "circulating_copies": 4,
-        "top_holders": [
-          {
-            "address": "0xd307f028d96ab495c41440ca20730feb8ab8b0f9",
-            "quantity": 1,
-            "ens_name": "dacatstudios.eth"
-          },
-          {
-            "address": "0x94ff0ec6ce56b65541f6a4763d35caf51db29821",
-            "quantity": 1,
-            "ens_name": "dagato.eth"
-          },
-          {
-            "address": "0x7614bc6c7439f2c9dab8993ad19abdee69bf6f91",
-            "quantity": 1,
-            "ens_name": "cryptlos.eth"
-          },
-          {
-            "address": "0x6376c6dbb1ce863f39ba3fa9530b3308104887aa",
-            "quantity": 1,
-            "ens_name": "grumpyx.eth"
-          }
-        ],
-        "holders": [
-          {
-            "address": "0xd307f028d96ab495c41440ca20730feb8ab8b0f9",
-            "quantity": 1,
-            "ens_name": "dacatstudios.eth"
-          },
-          {
-            "address": "0x94ff0ec6ce56b65541f6a4763d35caf51db29821",
-            "quantity": 1,
-            "ens_name": "dagato.eth"
-          },
-          {
-            "address": "0x7614bc6c7439f2c9dab8993ad19abdee69bf6f91",
-            "quantity": 1,
-            "ens_name": "cryptlos.eth"
-          },
-          {
-            "address": "0x6376c6dbb1ce863f39ba3fa9530b3308104887aa",
-            "quantity": 1,
-            "ens_name": "grumpyx.eth"
-          }
-        ]
+        "holder_count": 0,
+        "circulating_copies": 0,
+        "top_holders": [],
+        "holders": []
       },
       "minted_at": "2026-05-28T04:18:11+00:00",
       "is_1_of_1": false,

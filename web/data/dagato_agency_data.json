@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:21:51.611584+00:00",
+  "generated_at": "2027-01-02T15:04:08.430316+00:00",
   "source": "opensea_api_v2",
   "collection": {
     "id": "dagato-agency",
@@ -22,7 +22,7 @@
     "floor_symbol": "ETH",
     "num_owners": 22,
     "total_sales": 86,
-    "total_volume": 0.42980335916514867,
+    "total_volume": 0.43000000000000005,
     "piece_count": 15,
     "edition_count": 86,
     "case_file_count": 86,
@@ -46,7 +46,7 @@
         "floor_eth": 99.999,
         "floor_symbol": "ETH",
         "total_sales": 33,
-        "total_volume": 0.16480335916514866,
+        "total_volume": 0.165,
         "case_file_count": 33,
         "piece_count": 5,
         "listed_count": 1,
@@ -3155,7 +3155,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/33",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/33",
-      "updated_at": "2027-01-01T16:20:20.664318",
+      "updated_at": "2027-01-02T15:02:35.831258",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -3222,7 +3222,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/32",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/32",
-      "updated_at": "2027-01-01T16:20:20.664328",
+      "updated_at": "2027-01-02T15:02:35.831264",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -3296,7 +3296,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/31",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/31",
-      "updated_at": "2027-01-01T16:20:20.664331",
+      "updated_at": "2027-01-02T15:02:35.831268",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -3370,7 +3370,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/30",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/30",
-      "updated_at": "2027-01-01T16:20:20.664333",
+      "updated_at": "2027-01-02T15:02:35.831270",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -3437,7 +3437,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/29",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/29",
-      "updated_at": "2027-01-01T16:20:20.664336",
+      "updated_at": "2027-01-02T15:02:35.831273",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -3504,7 +3504,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/28",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/28",
-      "updated_at": "2027-01-01T16:20:20.664338",
+      "updated_at": "2027-01-02T15:02:35.831275",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -3571,7 +3571,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/27",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/27",
-      "updated_at": "2027-01-01T16:20:20.664341",
+      "updated_at": "2027-01-02T15:02:35.831278",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -3638,7 +3638,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/26",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/26",
-      "updated_at": "2027-01-01T16:20:20.664343",
+      "updated_at": "2027-01-02T15:02:35.831280",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -3705,7 +3705,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/25",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/25",
-      "updated_at": "2027-01-01T16:20:20.664346",
+      "updated_at": "2027-01-02T15:02:35.831282",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -3772,7 +3772,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/24",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/24",
-      "updated_at": "2027-01-01T16:20:20.664348",
+      "updated_at": "2027-01-02T15:02:35.831284",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -3839,7 +3839,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/23",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/23",
-      "updated_at": "2027-01-01T16:20:20.664351",
+      "updated_at": "2027-01-02T15:02:35.831287",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -3906,7 +3906,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/22",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/22",
-      "updated_at": "2027-01-01T16:20:20.664354",
+      "updated_at": "2027-01-02T15:02:35.831289",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -3973,7 +3973,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/21",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/21",
-      "updated_at": "2027-01-01T16:20:20.664356",
+      "updated_at": "2027-01-02T15:02:35.831291",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -4040,7 +4040,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/20",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/20",
-      "updated_at": "2027-01-01T16:20:20.664359",
+      "updated_at": "2027-01-02T15:02:35.831293",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -4107,7 +4107,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/19",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/19",
-      "updated_at": "2027-01-01T16:20:20.664361",
+      "updated_at": "2027-01-02T15:02:35.831296",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -4174,7 +4174,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/18",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/18",
-      "updated_at": "2027-01-01T16:20:20.664363",
+      "updated_at": "2027-01-02T15:02:35.831298",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -4241,7 +4241,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/17",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/17",
-      "updated_at": "2027-01-01T16:20:20.664366",
+      "updated_at": "2027-01-02T15:02:35.831300",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -4308,7 +4308,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/16",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/16",
-      "updated_at": "2027-01-01T16:20:20.664369",
+      "updated_at": "2027-01-02T15:02:35.831302",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -4375,7 +4375,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/15",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/15",
-      "updated_at": "2027-01-01T16:20:20.664371",
+      "updated_at": "2027-01-02T15:02:35.831305",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -4449,7 +4449,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/14",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/14",
-      "updated_at": "2027-01-01T16:20:20.664374",
+      "updated_at": "2027-01-02T15:02:35.831307",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -4516,7 +4516,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/13",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/13",
-      "updated_at": "2027-01-01T16:20:20.664376",
+      "updated_at": "2027-01-02T15:02:35.831309",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -4583,7 +4583,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/12",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/12",
-      "updated_at": "2027-01-01T16:20:20.664378",
+      "updated_at": "2027-01-02T15:02:35.831312",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -4650,7 +4650,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/11",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/11",
-      "updated_at": "2027-01-01T16:20:20.664381",
+      "updated_at": "2027-01-02T15:02:35.831314",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -4717,7 +4717,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/10",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/10",
-      "updated_at": "2027-01-01T16:20:20.664383",
+      "updated_at": "2027-01-02T15:02:35.831317",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -4784,7 +4784,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/9",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/9",
-      "updated_at": "2027-01-01T16:20:20.664386",
+      "updated_at": "2027-01-02T15:02:35.831319",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -4851,7 +4851,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/8",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/8",
-      "updated_at": "2027-01-01T16:20:20.664389",
+      "updated_at": "2027-01-02T15:02:35.831321",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -4918,7 +4918,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/7",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/7",
-      "updated_at": "2027-01-01T16:20:20.664391",
+      "updated_at": "2027-01-02T15:02:35.831324",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -4985,7 +4985,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/6",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/6",
-      "updated_at": "2027-01-01T16:20:20.664394",
+      "updated_at": "2027-01-02T15:02:35.831326",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -5067,7 +5067,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/5",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/5",
-      "updated_at": "2027-01-01T16:20:20.664396",
+      "updated_at": "2027-01-02T15:02:35.831328",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -5134,7 +5134,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/4",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/4",
-      "updated_at": "2027-01-01T16:20:20.664399",
+      "updated_at": "2027-01-02T15:02:35.831330",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -5201,7 +5201,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/3",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/3",
-      "updated_at": "2027-01-01T16:20:20.664401",
+      "updated_at": "2027-01-02T15:02:35.831332",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -5268,7 +5268,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/2",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/2",
-      "updated_at": "2027-01-01T16:20:20.664404",
+      "updated_at": "2027-01-02T15:02:35.831335",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -5335,7 +5335,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x716d87b0d348b715c423599c080ab426747bcf6e/1",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmVLrUCyDsPb6LEbxL8XXgnr9eHg7BxqSCR5UJbah1YPvC/1",
-      "updated_at": "2027-01-01T16:20:20.664406",
+      "updated_at": "2027-01-02T15:02:35.831337",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -5406,7 +5406,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/33",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/33",
-      "updated_at": "2027-01-01T16:20:55.487560",
+      "updated_at": "2027-01-02T15:03:10.430101",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -5479,7 +5479,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/32",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/32",
-      "updated_at": "2027-01-01T16:20:55.487569",
+      "updated_at": "2027-01-02T15:03:10.430107",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -5552,7 +5552,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/31",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/31",
-      "updated_at": "2027-01-01T16:20:55.487572",
+      "updated_at": "2027-01-02T15:03:10.430109",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -5625,7 +5625,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/30",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/30",
-      "updated_at": "2027-01-01T16:20:55.487575",
+      "updated_at": "2027-01-02T15:03:10.430111",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -5698,7 +5698,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/29",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/29",
-      "updated_at": "2027-01-01T16:20:55.487577",
+      "updated_at": "2027-01-02T15:03:10.430112",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -5771,7 +5771,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/28",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/28",
-      "updated_at": "2027-01-01T16:20:55.487579",
+      "updated_at": "2027-01-02T15:03:10.430116",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -5844,7 +5844,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/27",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/27",
-      "updated_at": "2027-01-01T16:20:55.487582",
+      "updated_at": "2027-01-02T15:03:10.430118",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -5917,7 +5917,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/26",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/26",
-      "updated_at": "2027-01-01T16:20:55.487584",
+      "updated_at": "2027-01-02T15:03:10.430120",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -5990,7 +5990,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/25",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/25",
-      "updated_at": "2027-01-01T16:20:55.487586",
+      "updated_at": "2027-01-02T15:03:10.430121",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -6063,7 +6063,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/24",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/24",
-      "updated_at": "2027-01-01T16:20:55.487589",
+      "updated_at": "2027-01-02T15:03:10.430123",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -6136,7 +6136,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/23",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/23",
-      "updated_at": "2027-01-01T16:20:55.487591",
+      "updated_at": "2027-01-02T15:03:10.430125",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -6209,7 +6209,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/22",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/22",
-      "updated_at": "2027-01-01T16:20:55.487594",
+      "updated_at": "2027-01-02T15:03:10.430126",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -6282,7 +6282,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/21",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/21",
-      "updated_at": "2027-01-01T16:20:55.487596",
+      "updated_at": "2027-01-02T15:03:10.430128",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -6355,7 +6355,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/20",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/20",
-      "updated_at": "2027-01-01T16:20:55.487598",
+      "updated_at": "2027-01-02T15:03:10.430129",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -6428,7 +6428,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/19",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/19",
-      "updated_at": "2027-01-01T16:20:55.487600",
+      "updated_at": "2027-01-02T15:03:10.430131",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -6501,7 +6501,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/18",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/18",
-      "updated_at": "2027-01-01T16:20:55.487603",
+      "updated_at": "2027-01-02T15:03:10.430133",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -6574,7 +6574,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/17",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/17",
-      "updated_at": "2027-01-01T16:20:55.487605",
+      "updated_at": "2027-01-02T15:03:10.430134",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -6647,7 +6647,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/16",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/16",
-      "updated_at": "2027-01-01T16:20:55.487607",
+      "updated_at": "2027-01-02T15:03:10.430136",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -6720,7 +6720,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/15",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/15",
-      "updated_at": "2027-01-01T16:20:55.487609",
+      "updated_at": "2027-01-02T15:03:10.430138",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -6793,7 +6793,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/14",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/14",
-      "updated_at": "2027-01-01T16:20:55.487612",
+      "updated_at": "2027-01-02T15:03:10.430139",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -6866,7 +6866,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/13",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/13",
-      "updated_at": "2027-01-01T16:20:55.487614",
+      "updated_at": "2027-01-02T15:03:10.430141",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -6939,7 +6939,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/12",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/12",
-      "updated_at": "2027-01-01T16:20:55.487617",
+      "updated_at": "2027-01-02T15:03:10.430143",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -7012,7 +7012,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/11",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/11",
-      "updated_at": "2027-01-01T16:20:55.487619",
+      "updated_at": "2027-01-02T15:03:10.430144",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -7085,7 +7085,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/10",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/10",
-      "updated_at": "2027-01-01T16:20:55.487622",
+      "updated_at": "2027-01-02T15:03:10.430146",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -7158,7 +7158,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/9",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/9",
-      "updated_at": "2027-01-01T16:20:55.487624",
+      "updated_at": "2027-01-02T15:03:10.430147",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -7231,7 +7231,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/8",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/8",
-      "updated_at": "2027-01-01T16:20:55.487627",
+      "updated_at": "2027-01-02T15:03:10.430149",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -7304,7 +7304,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/7",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/7",
-      "updated_at": "2027-01-01T16:20:55.487630",
+      "updated_at": "2027-01-02T15:03:10.430151",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -7377,7 +7377,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/6",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/6",
-      "updated_at": "2027-01-01T16:20:55.487632",
+      "updated_at": "2027-01-02T15:03:10.430152",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -7450,7 +7450,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/5",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/5",
-      "updated_at": "2027-01-01T16:20:55.487634",
+      "updated_at": "2027-01-02T15:03:10.430154",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -7523,7 +7523,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/4",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/4",
-      "updated_at": "2027-01-01T16:20:55.487637",
+      "updated_at": "2027-01-02T15:03:10.430156",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -7596,7 +7596,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/3",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/3",
-      "updated_at": "2027-01-01T16:20:55.487639",
+      "updated_at": "2027-01-02T15:03:10.430157",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -7669,7 +7669,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/2",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/2",
-      "updated_at": "2027-01-01T16:20:55.487641",
+      "updated_at": "2027-01-02T15:03:10.430159",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -7742,7 +7742,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0xeac8fc9a9f4825a9bb7b4ee4b7e90e9c6c27542f/1",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmZmeGddgabUxaP9QFkCgzNhGYRW6ng8cB4nGVzbvAToan/1",
-      "updated_at": "2027-01-01T16:20:55.487643",
+      "updated_at": "2027-01-02T15:03:10.430160",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -7815,7 +7815,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x1dc4774536ad44eed3e327b67c103815c54a8734/20",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmWyEGKY6rVLkEhBwcvob53C6CKQbituFWU8uzZ8QU5sqH/20",
-      "updated_at": "2027-01-01T16:21:30.570264",
+      "updated_at": "2027-01-02T15:03:47.461672",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -7888,7 +7888,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x1dc4774536ad44eed3e327b67c103815c54a8734/19",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmWyEGKY6rVLkEhBwcvob53C6CKQbituFWU8uzZ8QU5sqH/19",
-      "updated_at": "2027-01-01T16:21:30.570271",
+      "updated_at": "2027-01-02T15:03:47.461679",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -7961,7 +7961,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x1dc4774536ad44eed3e327b67c103815c54a8734/18",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmWyEGKY6rVLkEhBwcvob53C6CKQbituFWU8uzZ8QU5sqH/18",
-      "updated_at": "2027-01-01T16:21:30.570274",
+      "updated_at": "2027-01-02T15:03:47.461681",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -8034,7 +8034,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x1dc4774536ad44eed3e327b67c103815c54a8734/17",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmWyEGKY6rVLkEhBwcvob53C6CKQbituFWU8uzZ8QU5sqH/17",
-      "updated_at": "2027-01-01T16:21:30.570277",
+      "updated_at": "2027-01-02T15:03:47.461684",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -8107,7 +8107,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x1dc4774536ad44eed3e327b67c103815c54a8734/16",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmWyEGKY6rVLkEhBwcvob53C6CKQbituFWU8uzZ8QU5sqH/16",
-      "updated_at": "2027-01-01T16:21:30.570279",
+      "updated_at": "2027-01-02T15:03:47.461686",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -8180,7 +8180,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x1dc4774536ad44eed3e327b67c103815c54a8734/15",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmWyEGKY6rVLkEhBwcvob53C6CKQbituFWU8uzZ8QU5sqH/15",
-      "updated_at": "2027-01-01T16:21:30.570282",
+      "updated_at": "2027-01-02T15:03:47.461688",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -8253,7 +8253,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x1dc4774536ad44eed3e327b67c103815c54a8734/14",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmWyEGKY6rVLkEhBwcvob53C6CKQbituFWU8uzZ8QU5sqH/14",
-      "updated_at": "2027-01-01T16:21:30.570284",
+      "updated_at": "2027-01-02T15:03:47.461691",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -8326,7 +8326,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x1dc4774536ad44eed3e327b67c103815c54a8734/13",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmWyEGKY6rVLkEhBwcvob53C6CKQbituFWU8uzZ8QU5sqH/13",
-      "updated_at": "2027-01-01T16:21:30.570286",
+      "updated_at": "2027-01-02T15:03:47.461693",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -8399,7 +8399,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x1dc4774536ad44eed3e327b67c103815c54a8734/12",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmWyEGKY6rVLkEhBwcvob53C6CKQbituFWU8uzZ8QU5sqH/12",
-      "updated_at": "2027-01-01T16:21:30.570289",
+      "updated_at": "2027-01-02T15:03:47.461695",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -8472,7 +8472,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x1dc4774536ad44eed3e327b67c103815c54a8734/11",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmWyEGKY6rVLkEhBwcvob53C6CKQbituFWU8uzZ8QU5sqH/11",
-      "updated_at": "2027-01-01T16:21:30.570291",
+      "updated_at": "2027-01-02T15:03:47.461697",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -8545,7 +8545,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x1dc4774536ad44eed3e327b67c103815c54a8734/10",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmWyEGKY6rVLkEhBwcvob53C6CKQbituFWU8uzZ8QU5sqH/10",
-      "updated_at": "2027-01-01T16:21:30.570293",
+      "updated_at": "2027-01-02T15:03:47.461699",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -8618,7 +8618,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x1dc4774536ad44eed3e327b67c103815c54a8734/9",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmWyEGKY6rVLkEhBwcvob53C6CKQbituFWU8uzZ8QU5sqH/9",
-      "updated_at": "2027-01-01T16:21:30.570296",
+      "updated_at": "2027-01-02T15:03:47.461701",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -8691,7 +8691,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x1dc4774536ad44eed3e327b67c103815c54a8734/8",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmWyEGKY6rVLkEhBwcvob53C6CKQbituFWU8uzZ8QU5sqH/8",
-      "updated_at": "2027-01-01T16:21:30.570298",
+      "updated_at": "2027-01-02T15:03:47.461704",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -8764,7 +8764,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x1dc4774536ad44eed3e327b67c103815c54a8734/7",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmWyEGKY6rVLkEhBwcvob53C6CKQbituFWU8uzZ8QU5sqH/7",
-      "updated_at": "2027-01-01T16:21:30.570301",
+      "updated_at": "2027-01-02T15:03:47.461706",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -8837,7 +8837,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x1dc4774536ad44eed3e327b67c103815c54a8734/6",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmWyEGKY6rVLkEhBwcvob53C6CKQbituFWU8uzZ8QU5sqH/6",
-      "updated_at": "2027-01-01T16:21:30.570303",
+      "updated_at": "2027-01-02T15:03:47.461708",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -8910,7 +8910,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x1dc4774536ad44eed3e327b67c103815c54a8734/5",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmWyEGKY6rVLkEhBwcvob53C6CKQbituFWU8uzZ8QU5sqH/5",
-      "updated_at": "2027-01-01T16:21:30.570305",
+      "updated_at": "2027-01-02T15:03:47.461710",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -8983,7 +8983,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x1dc4774536ad44eed3e327b67c103815c54a8734/4",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmWyEGKY6rVLkEhBwcvob53C6CKQbituFWU8uzZ8QU5sqH/4",
-      "updated_at": "2027-01-01T16:21:30.570307",
+      "updated_at": "2027-01-02T15:03:47.461712",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -9056,7 +9056,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x1dc4774536ad44eed3e327b67c103815c54a8734/3",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmWyEGKY6rVLkEhBwcvob53C6CKQbituFWU8uzZ8QU5sqH/3",
-      "updated_at": "2027-01-01T16:21:30.570309",
+      "updated_at": "2027-01-02T15:03:47.461714",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -9129,7 +9129,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x1dc4774536ad44eed3e327b67c103815c54a8734/2",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmWyEGKY6rVLkEhBwcvob53C6CKQbituFWU8uzZ8QU5sqH/2",
-      "updated_at": "2027-01-01T16:21:30.570311",
+      "updated_at": "2027-01-02T15:03:47.461716",
       "traits": [
         {
           "trait_type": "Rarity",
@@ -9202,7 +9202,7 @@
       "media_type": "image",
       "opensea_url": "https://opensea.io/assets/ethereum/0x1dc4774536ad44eed3e327b67c103815c54a8734/1",
       "metadata_url": "https://ipfs2.seadn.io/ipfs/QmWyEGKY6rVLkEhBwcvob53C6CKQbituFWU8uzZ8QU5sqH/1",
-      "updated_at": "2027-01-01T16:21:30.570314",
+      "updated_at": "2027-01-02T15:03:47.461718",
       "traits": [
         {
           "trait_type": "Rarity",
